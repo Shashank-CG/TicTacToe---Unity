@@ -491,4 +491,5 @@ public class OfflineGameManager : MonoBehaviour
             Invoke(nameof(PerformAIMove), 0.6f);
         }
     }
+    // Learning Git - first practical change
 }
