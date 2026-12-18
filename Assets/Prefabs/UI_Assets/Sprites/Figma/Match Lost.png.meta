@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: d01e196162b80a54797db02b70360428
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 783557100049134556
+    second: Match Lost_0
+  - first:
+      213: -9030654446842278026
+    second: Match Lost_1
+  - first:
+      213: -3326853990827696143
+    second: Match Lost_2
+  - first:
+      213: 28913527916196575
+    second: Match Lost_3
+  - first:
+      213: 4540277931058694231
+    second: Match Lost_4
+  - first:
+      213: -4660265567387348870
+    second: Match Lost_5
+  - first:
+      213: -5396655088930657568
+    second: Match Lost_6
+  - first:
+      213: 7545960965405884970
+    second: Match Lost_7
+  - first:
+      213: -1054788712333876335
+    second: Match Lost_8
+  - first:
+      213: 2477355239248342778
+    second: Match Lost_9
+  - first:
+      213: -1169020858034783368
+    second: Match Lost_10
+  - first:
+      213: -3427321732079505882
+    second: Match Lost_11
+  - first:
+      213: 5863931578461997231
+    second: Match Lost_12
+  - first:
+      213: -514274461069402275
+    second: Match Lost_13
+  - first:
+      213: 2573405147596301386
+    second: Match Lost_14
+  - first:
+      213: -3762960991949645020
+    second: Match Lost_15
+  - first:
+      213: 5233980179992422694
+    second: Match Lost_16
+  - first:
+      213: -1899590484717902880
+    second: Match Lost_17
+  - first:
+      213: -5802647165243908127
+    second: Match Lost_18
+  - first:
+      213: 816342022865712872
+    second: Match Lost_19
+  - first:
+      213: 7228085974581352661
+    second: Match Lost_20
+  - first:
+      213: 5310031858304059456
+    second: Match Lost_21
+  - first:
+      213: 8541452247590653570
+    second: Match Lost_22
+  - first:
+      213: 1186622365039030561
+    second: Match Lost_23
+  - first:
+      213: 1203183924648077558
+    second: Match Lost_24
+  - first:
+      213: 2873373587648035446
+    second: Match Lost_25
+  - first:
+      213: 6716711916925860965
+    second: Match Lost_26
+  - first:
+      213: 803788027442349561
+    second: Match Lost_27
+  - first:
+      213: 8074259740804534674
+    second: Match Lost_28
+  - first:
+      213: -3940144057580271849
+    second: Match Lost_29
+  - first:
+      213: -735789343780264051
+    second: Match Lost_30
+  - first:
+      213: -903783036050134048
+    second: Match Lost_31
+  - first:
+      213: -2666317603072567580
+    second: Match Lost_32
+  - first:
+      213: 1414540920763707741
+    second: Match Lost_33
+  - first:
+      213: -8171518979894663774
+    second: Match Lost_34
+  - first:
+      213: -2718955838107297778
+    second: Match Lost_35
+  - first:
+      213: -4600589046517199245
+    second: Match Lost_36
+  - first:
+      213: -3296147015476595521
+    second: Match Lost_37
+  - first:
+      213: -8846635003044576944
+    second: Match Lost_38
+  - first:
+      213: -3364948737434017374
+    second: Match Lost_39
+  - first:
+      213: -65139996884965849
+    second: Match Lost_40
+  - first:
+      213: -1981950369865325104
+    second: Match Lost_41
+  - first:
+      213: -5188191877864510854
+    second: Match Lost_42
+  - first:
+      213: 4531729803183089051
+    second: Match Lost_43
+  - first:
+      213: -1349392700307340376
+    second: Match Lost_44
+  - first:
+      213: -2001230618604934110
+    second: Match Lost_45
+  - first:
+      213: 6371194319433746911
+    second: Match Lost_46
+  - first:
+      213: 8063167907380740047
+    second: Match Lost_47
+  - first:
+      213: 5023952474737204799
+    second: Match Lost_48
+  - first:
+      213: 8899712795537280341
+    second: Match Lost_49
+  - first:
+      213: -5537913074254489010
+    second: Match Lost_50
+  - first:
+      213: 6881559117104554411
+    second: Match Lost_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Match Lost_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1343
+        height: 756
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3f9a1f701cfda00800000000000000
+      internalID: 783557100049134556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 497
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f0aa680abaca280800000000000000
+      internalID: -9030654446842278026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 469
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffdf19fbe3a4d1d0800000000000000
+      internalID: -3326853990827696143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_3
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 461
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2f5a053b8b66000800000000000000
+      internalID: 28913527916196575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_4
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 448
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7588c4e09be420f30800000000000000
+      internalID: 4540277931058694231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_5
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 451
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7094e85829635fb0800000000000000
+      internalID: -4660265567387348870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_6
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 441
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eaebf01aca3b15b0800000000000000
+      internalID: -5396655088930657568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_7
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 448
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a224bff8483a8b860800000000000000
+      internalID: 7545960965405884970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_8
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 448
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1936f303143ac51f0800000000000000
+      internalID: -1054788712333876335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_9
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 447
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afea9d9e675516220800000000000000
+      internalID: 2477355239248342778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_10
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 446
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b70dd29bdc6cfe0800000000000000
+      internalID: -1169020858034783368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_11
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 448
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62eac6c1b05bf60d0800000000000000
+      internalID: -3427321732079505882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_12
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 438
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa84c61c3bed06150800000000000000
+      internalID: 5863931578461997231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_13
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 437
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f17e63a1eecd8f0800000000000000
+      internalID: -514274461069402275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_14
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 440
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44a3a5e85296b320800000000000000
+      internalID: 2573405147596301386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_15
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 442
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b90333ae647cbc0800000000000000
+      internalID: -3762960991949645020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_16
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 436
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62922ed2e35d2a840800000000000000
+      internalID: 5233980179992422694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_17
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 441
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e36da3c48c43a5e0800000000000000
+      internalID: -1899590484717902880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_18
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 416
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef95be952bd87fa0800000000000000
+      internalID: -5802647165243908127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_19
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 424
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e67220aeba345b00800000000000000
+      internalID: 816342022865712872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_20
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 421
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d897e8d5e15f4460800000000000000
+      internalID: 7228085974581352661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_21
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 415
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048883467d501b940800000000000000
+      internalID: 5310031858304059456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_22
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 412
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e4a9b8095598670800000000000000
+      internalID: 8541452247590653570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_23
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 407
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1217fa601cab77010800000000000000
+      internalID: 1186622365039030561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_24
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 409
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8eb1c976192b010800000000000000
+      internalID: 1203183924648077558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_25
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 407
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a30cedd0640e720800000000000000
+      internalID: 2873373587648035446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_26
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 396
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cbffad6ed863d50800000000000000
+      internalID: 6716711916925860965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_27
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 403
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5c96ac3f0a72b00800000000000000
+      internalID: 803788027442349561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_28
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 403
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29154ea74788d0070800000000000000
+      internalID: 8074259740804534674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_29
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 399
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717cf0cfadbc159c0800000000000000
+      internalID: -3940144057580271849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_30
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 386
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87a57e7d73f9c5f0800000000000000
+      internalID: -735789343780264051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_31
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 383
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb253efd1e1573f0800000000000000
+      internalID: -903783036050134048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_32
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 372
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e61d7a44465ffad0800000000000000
+      internalID: -2666317603072567580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_33
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 374
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51ff5e097571a310800000000000000
+      internalID: 1414540920763707741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_34
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 376
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5240848cee89e80800000000000000
+      internalID: -8171518979894663774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_35
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 360
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08d3a52214544ad0800000000000000
+      internalID: -2718955838107297778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_36
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 334
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e0acc13ac6720c0800000000000000
+      internalID: -4600589046517199245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_37
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 341
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4bd0fc0cbb142d0800000000000000
+      internalID: -3296147015476595521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_38
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 341
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051cdf116507a3580800000000000000
+      internalID: -8846635003044576944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_39
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 324
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1a8d993fc4d41d0800000000000000
+      internalID: -3364948737434017374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_40
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 329
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72660099483981ff0800000000000000
+      internalID: -65139996884965849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_41
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 244
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d529b1b3a2be74e0800000000000000
+      internalID: -1981950369865325104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_42
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 223
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7aa15da9f6dff7b0800000000000000
+      internalID: -5188191877864510854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_43
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 232
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9567c0fe30f3ee30800000000000000
+      internalID: 4531729803183089051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_44
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 218
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a30dab0d7ef54de0800000000000000
+      internalID: -1349392700307340376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_45
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 213
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22cea68fa533a34e0800000000000000
+      internalID: -2001230618604934110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_46
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 189
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9c5dc3a770b6850800000000000000
+      internalID: 6371194319433746911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_47
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 173
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf32c3cd7026ef60800000000000000
+      internalID: 8063167907380740047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_48
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 176
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ed721682aa8b540800000000000000
+      internalID: 5023952474737204799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_49
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 178
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d8ff482a1228b70800000000000000
+      internalID: 8899712795537280341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_50
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 165
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ad11c66616523b0800000000000000
+      internalID: -5537913074254489010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Match Lost_51
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 161
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba12ed39e85308f50800000000000000
+      internalID: 6881559117104554411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Match Lost_0: 783557100049134556
+      Match Lost_1: -9030654446842278026
+      Match Lost_10: -1169020858034783368
+      Match Lost_11: -3427321732079505882
+      Match Lost_12: 5863931578461997231
+      Match Lost_13: -514274461069402275
+      Match Lost_14: 2573405147596301386
+      Match Lost_15: -3762960991949645020
+      Match Lost_16: 5233980179992422694
+      Match Lost_17: -1899590484717902880
+      Match Lost_18: -5802647165243908127
+      Match Lost_19: 816342022865712872
+      Match Lost_2: -3326853990827696143
+      Match Lost_20: 7228085974581352661
+      Match Lost_21: 5310031858304059456
+      Match Lost_22: 8541452247590653570
+      Match Lost_23: 1186622365039030561
+      Match Lost_24: 1203183924648077558
+      Match Lost_25: 2873373587648035446
+      Match Lost_26: 6716711916925860965
+      Match Lost_27: 803788027442349561
+      Match Lost_28: 8074259740804534674
+      Match Lost_29: -3940144057580271849
+      Match Lost_3: 28913527916196575
+      Match Lost_30: -735789343780264051
+      Match Lost_31: -903783036050134048
+      Match Lost_32: -2666317603072567580
+      Match Lost_33: 1414540920763707741
+      Match Lost_34: -8171518979894663774
+      Match Lost_35: -2718955838107297778
+      Match Lost_36: -4600589046517199245
+      Match Lost_37: -3296147015476595521
+      Match Lost_38: -8846635003044576944
+      Match Lost_39: -3364948737434017374
+      Match Lost_4: 4540277931058694231
+      Match Lost_40: -65139996884965849
+      Match Lost_41: -1981950369865325104
+      Match Lost_42: -5188191877864510854
+      Match Lost_43: 4531729803183089051
+      Match Lost_44: -1349392700307340376
+      Match Lost_45: -2001230618604934110
+      Match Lost_46: 6371194319433746911
+      Match Lost_47: 8063167907380740047
+      Match Lost_48: 5023952474737204799
+      Match Lost_49: 8899712795537280341
+      Match Lost_5: -4660265567387348870
+      Match Lost_50: -5537913074254489010
+      Match Lost_51: 6881559117104554411
+      Match Lost_6: -5396655088930657568
+      Match Lost_7: 7545960965405884970
+      Match Lost_8: -1054788712333876335
+      Match Lost_9: 2477355239248342778
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

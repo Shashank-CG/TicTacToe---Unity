@@ -1,0 +1,1911 @@
+fileFormatVersion: 2
+guid: eae831f610e70674faf0a7bcd4ff9345
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9036355176282126835
+    second: Play 1st Move_0
+  - first:
+      213: 7129627957041873589
+    second: Play 1st Move_1
+  - first:
+      213: -28080873889533287
+    second: Play 1st Move_2
+  - first:
+      213: -7436646611691923116
+    second: Play 1st Move_3
+  - first:
+      213: -4446297642711848601
+    second: Play 1st Move_4
+  - first:
+      213: 9081277636926879966
+    second: Play 1st Move_5
+  - first:
+      213: -3270261905726500232
+    second: Play 1st Move_6
+  - first:
+      213: -5970806907616616933
+    second: Play 1st Move_7
+  - first:
+      213: -4425689498751903114
+    second: Play 1st Move_8
+  - first:
+      213: -8695232980777118988
+    second: Play 1st Move_9
+  - first:
+      213: 1236182918883855724
+    second: Play 1st Move_10
+  - first:
+      213: 6024884903835827315
+    second: Play 1st Move_11
+  - first:
+      213: -4516868972029498447
+    second: Play 1st Move_12
+  - first:
+      213: 7946957359414156222
+    second: Play 1st Move_13
+  - first:
+      213: 3987414358708782461
+    second: Play 1st Move_14
+  - first:
+      213: 5408186495872209093
+    second: Play 1st Move_15
+  - first:
+      213: 7534055558478403089
+    second: Play 1st Move_16
+  - first:
+      213: -4738028812328213579
+    second: Play 1st Move_17
+  - first:
+      213: 8286997956547252447
+    second: Play 1st Move_18
+  - first:
+      213: 8351628341567928955
+    second: Play 1st Move_19
+  - first:
+      213: 4081667015533488449
+    second: Play 1st Move_20
+  - first:
+      213: -7584776043274521300
+    second: Play 1st Move_21
+  - first:
+      213: 7305901960033562880
+    second: Play 1st Move_22
+  - first:
+      213: 2849189971127125668
+    second: Play 1st Move_23
+  - first:
+      213: -7166576889730268421
+    second: Play 1st Move_24
+  - first:
+      213: 5972624315351877975
+    second: Play 1st Move_25
+  - first:
+      213: 603277998126806396
+    second: Play 1st Move_26
+  - first:
+      213: -1599582970945987546
+    second: Play 1st Move_27
+  - first:
+      213: -8352495455907991069
+    second: Play 1st Move_28
+  - first:
+      213: 6978145818898000703
+    second: Play 1st Move_29
+  - first:
+      213: -474768610523221078
+    second: Play 1st Move_30
+  - first:
+      213: -2262957338621395774
+    second: Play 1st Move_31
+  - first:
+      213: 3921352964679055175
+    second: Play 1st Move_32
+  - first:
+      213: -7937960779052960372
+    second: Play 1st Move_33
+  - first:
+      213: 2442113836797349906
+    second: Play 1st Move_34
+  - first:
+      213: -1671380465802016837
+    second: Play 1st Move_35
+  - first:
+      213: -4654950706143345965
+    second: Play 1st Move_36
+  - first:
+      213: -8118490354270049450
+    second: Play 1st Move_37
+  - first:
+      213: -8317645601594108922
+    second: Play 1st Move_38
+  - first:
+      213: 3501582800980190949
+    second: Play 1st Move_39
+  - first:
+      213: -2330588871231089758
+    second: Play 1st Move_40
+  - first:
+      213: -2747748435492462538
+    second: Play 1st Move_41
+  - first:
+      213: 59732642573016654
+    second: Play 1st Move_42
+  - first:
+      213: 8548622113607175395
+    second: Play 1st Move_43
+  - first:
+      213: -1456565825057082337
+    second: Play 1st Move_44
+  - first:
+      213: 6521388286998984124
+    second: Play 1st Move_45
+  - first:
+      213: 2380646051592346579
+    second: Play 1st Move_46
+  - first:
+      213: 3301292874762382670
+    second: Play 1st Move_47
+  - first:
+      213: 8363475046529707122
+    second: Play 1st Move_48
+  - first:
+      213: -5142271206977013974
+    second: Play 1st Move_49
+  - first:
+      213: -2087166580063349749
+    second: Play 1st Move_50
+  - first:
+      213: 1354384865383985813
+    second: Play 1st Move_51
+  - first:
+      213: 3462659201527362870
+    second: Play 1st Move_52
+  - first:
+      213: -7169973578141989625
+    second: Play 1st Move_53
+  - first:
+      213: -6337473952744011052
+    second: Play 1st Move_54
+  - first:
+      213: -4521403877911961783
+    second: Play 1st Move_55
+  - first:
+      213: 4795517013661609973
+    second: Play 1st Move_56
+  - first:
+      213: 5326653728085197092
+    second: Play 1st Move_57
+  - first:
+      213: 3077655225792512747
+    second: Play 1st Move_58
+  - first:
+      213: -5302616369108312412
+    second: Play 1st Move_59
+  - first:
+      213: -7438689164416085050
+    second: Play 1st Move_60
+  - first:
+      213: -7999557082981659655
+    second: Play 1st Move_61
+  - first:
+      213: 440874597199137549
+    second: Play 1st Move_62
+  - first:
+      213: -4054943653669338531
+    second: Play 1st Move_63
+  - first:
+      213: -920957327109106391
+    second: Play 1st Move_64
+  - first:
+      213: 8134148242786942952
+    second: Play 1st Move_65
+  - first:
+      213: 3688627711489328461
+    second: Play 1st Move_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Play 1st Move_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1344
+        height: 654
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9fe8af725976d70800000000000000
+      internalID: 9036355176282126835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_1
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 641
+        width: 319
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2cc204ad681f260800000000000000
+      internalID: 7129627957041873589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_2
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 647
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992f4de089c3c9ff0800000000000000
+      internalID: -28080873889533287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_3
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 641
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4599df5ce49bbc890800000000000000
+      internalID: -7436646611691923116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_4
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 635
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769e088f9d39b42c0800000000000000
+      internalID: -4446297642711848601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_5
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 636
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8b9b765ed270e70800000000000000
+      internalID: 9081277636926879966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_6
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 636
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8721ea29f12bd92d0800000000000000
+      internalID: -3270261905726500232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_7
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 448
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e101190ce632da0800000000000000
+      internalID: -5970806907616616933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_8
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 455
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a57b469dac492c0800000000000000
+      internalID: -4425689498751903114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_9
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 417
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2d48d5ca3545780800000000000000
+      internalID: -8695232980777118988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_10
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 401
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d4a7da0ddc72110800000000000000
+      internalID: 1236182918883855724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_11
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 405
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c7fb916e0bc9350800000000000000
+      internalID: 6024884903835827315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 352
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bba231f99bd051c0800000000000000
+      internalID: -4516868972029498447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_13
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 349
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb9e051d93494e60800000000000000
+      internalID: 7946957359414156222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_14
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 354
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d750127ab34265730800000000000000
+      internalID: 3987414358708782461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_15
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 327
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c01785d6fcbd0b40800000000000000
+      internalID: 5408186495872209093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_16
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 334
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11699210d975e8860800000000000000
+      internalID: 7534055558478403089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_17
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 330
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b36c99f5e32f3eb0800000000000000
+      internalID: -4738028812328213579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_18
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 322
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0136e2cb4510370800000000000000
+      internalID: 8286997956547252447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_19
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 320
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7abd335ab1f6e370800000000000000
+      internalID: 8351628341567928955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_20
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 325
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1496d48668ef4a830800000000000000
+      internalID: 4081667015533488449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_21
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 310
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25babfdf567db690800000000000000
+      internalID: -7584776043274521300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_22
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 313
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00171a3df17c36560800000000000000
+      internalID: 7305901960033562880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_23
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 291
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a643aede2b5a8720800000000000000
+      internalID: 2849189971127125668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_24
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 298
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf28a18f9443b8c90800000000000000
+      internalID: -7166576889730268421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_25
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 304
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759c865ab2603e250800000000000000
+      internalID: 5972624315351877975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_26
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 298
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75382b94264f5800800000000000000
+      internalID: 603277998126806396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 293
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c100c43c32dc9e0800000000000000
+      internalID: -1599582970945987546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_28
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 281
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e13a82e2a9f51c80800000000000000
+      internalID: -8352495455907991069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_29
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 292
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bea4686aa57d060800000000000000
+      internalID: 6978145818898000703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_30
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 288
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3f143d6784969f0800000000000000
+      internalID: -474768610523221078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_31
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 288
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccbb994a4c5890e0800000000000000
+      internalID: -2262957338621395774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_32
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 293
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747be92ceb17b6630800000000000000
+      internalID: 3921352964679055175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_33
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 290
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85b0938ab2b6d190800000000000000
+      internalID: -7937960779052960372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_34
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 286
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2105f5f789124e120800000000000000
+      internalID: 2442113836797349906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_35
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 283
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7085b52501ec8e0800000000000000
+      internalID: -1671380465802016837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_36
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 275
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d24f59eefa466fb0800000000000000
+      internalID: -4654950706143345965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_37
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 268
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b6c415904555f80800000000000000
+      internalID: -8118490354270049450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_38
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 280
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6049465e469c19c80800000000000000
+      internalID: -8317645601594108922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_39
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 274
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6aa0c510f189030800000000000000
+      internalID: 3501582800980190949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_40
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 272
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3dac405c518afd0800000000000000
+      internalID: -2330588871231089758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_41
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 266
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630265a2b590ed9d0800000000000000
+      internalID: -2747748435492462538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_42
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 270
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e5f0e958634d000800000000000000
+      internalID: 59732642573016654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_43
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 271
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecca90158ec2a670800000000000000
+      internalID: 8548622113607175395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_44
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 255
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14bf7d691d39cbe0800000000000000
+      internalID: -1456565825057082337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_45
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 255
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5b7f06810a08a50800000000000000
+      internalID: 6521388286998984124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_46
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 257
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db191188f0c90120800000000000000
+      internalID: 2380646051592346579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_47
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 256
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d6dbbe06c80dd20800000000000000
+      internalID: 3301292874762382670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_48
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 257
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c2f344e38011470800000000000000
+      internalID: 8363475046529707122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_49
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 259
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a277a69059bf2a8b0800000000000000
+      internalID: -5142271206977013974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_50
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 240
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04d140cd05e803e0800000000000000
+      internalID: -2087166580063349749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_51
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 248
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592b066fbddbbc210800000000000000
+      internalID: 1354384865383985813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_52
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 252
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635b645a236dd0030800000000000000
+      internalID: 3462659201527362870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_53
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 243
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70509e1d4032f7c90800000000000000
+      internalID: -7169973578141989625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_54
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 238
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da07617405cc08a0800000000000000
+      internalID: -6337473952744011052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_55
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 232
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fdbf2e02fb041c0800000000000000
+      internalID: -4521403877911961783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_56
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 243
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff64a1f0591d8240800000000000000
+      internalID: 4795517013661609973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_57
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 225
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421470808531ce940800000000000000
+      internalID: 5326653728085197092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_58
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 229
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2cc7a2f1706ba20800000000000000
+      internalID: 3077655225792512747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_59
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 216
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae902bb1825966b0800000000000000
+      internalID: -5302616369108312412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_60
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 218
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c39e68ed9774c890800000000000000
+      internalID: -7438689164416085050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_61
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 101
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb0b6c673ddbf090800000000000000
+      internalID: -7999557082981659655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_62
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 112
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b4c8c3c1d4e1600800000000000000
+      internalID: 440874597199137549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_63
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 111
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5280d22b32f9b7c0800000000000000
+      internalID: -4054943653669338531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_64
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 103
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9255e50c03a1833f0800000000000000
+      internalID: -920957327109106391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_65
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 99
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8effea1fabc42e070800000000000000
+      internalID: 8134148242786942952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play 1st Move_66
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45cbf34c53a03330800000000000000
+      internalID: 3688627711489328461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Play 1st Move_0: 9036355176282126835
+      Play 1st Move_1: 7129627957041873589
+      Play 1st Move_10: 1236182918883855724
+      Play 1st Move_11: 6024884903835827315
+      Play 1st Move_12: -4516868972029498447
+      Play 1st Move_13: 7946957359414156222
+      Play 1st Move_14: 3987414358708782461
+      Play 1st Move_15: 5408186495872209093
+      Play 1st Move_16: 7534055558478403089
+      Play 1st Move_17: -4738028812328213579
+      Play 1st Move_18: 8286997956547252447
+      Play 1st Move_19: 8351628341567928955
+      Play 1st Move_2: -28080873889533287
+      Play 1st Move_20: 4081667015533488449
+      Play 1st Move_21: -7584776043274521300
+      Play 1st Move_22: 7305901960033562880
+      Play 1st Move_23: 2849189971127125668
+      Play 1st Move_24: -7166576889730268421
+      Play 1st Move_25: 5972624315351877975
+      Play 1st Move_26: 603277998126806396
+      Play 1st Move_27: -1599582970945987546
+      Play 1st Move_28: -8352495455907991069
+      Play 1st Move_29: 6978145818898000703
+      Play 1st Move_3: -7436646611691923116
+      Play 1st Move_30: -474768610523221078
+      Play 1st Move_31: -2262957338621395774
+      Play 1st Move_32: 3921352964679055175
+      Play 1st Move_33: -7937960779052960372
+      Play 1st Move_34: 2442113836797349906
+      Play 1st Move_35: -1671380465802016837
+      Play 1st Move_36: -4654950706143345965
+      Play 1st Move_37: -8118490354270049450
+      Play 1st Move_38: -8317645601594108922
+      Play 1st Move_39: 3501582800980190949
+      Play 1st Move_4: -4446297642711848601
+      Play 1st Move_40: -2330588871231089758
+      Play 1st Move_41: -2747748435492462538
+      Play 1st Move_42: 59732642573016654
+      Play 1st Move_43: 8548622113607175395
+      Play 1st Move_44: -1456565825057082337
+      Play 1st Move_45: 6521388286998984124
+      Play 1st Move_46: 2380646051592346579
+      Play 1st Move_47: 3301292874762382670
+      Play 1st Move_48: 8363475046529707122
+      Play 1st Move_49: -5142271206977013974
+      Play 1st Move_5: 9081277636926879966
+      Play 1st Move_50: -2087166580063349749
+      Play 1st Move_51: 1354384865383985813
+      Play 1st Move_52: 3462659201527362870
+      Play 1st Move_53: -7169973578141989625
+      Play 1st Move_54: -6337473952744011052
+      Play 1st Move_55: -4521403877911961783
+      Play 1st Move_56: 4795517013661609973
+      Play 1st Move_57: 5326653728085197092
+      Play 1st Move_58: 3077655225792512747
+      Play 1st Move_59: -5302616369108312412
+      Play 1st Move_6: -3270261905726500232
+      Play 1st Move_60: -7438689164416085050
+      Play 1st Move_61: -7999557082981659655
+      Play 1st Move_62: 440874597199137549
+      Play 1st Move_63: -4054943653669338531
+      Play 1st Move_64: -920957327109106391
+      Play 1st Move_65: 8134148242786942952
+      Play 1st Move_66: 3688627711489328461
+      Play 1st Move_7: -5970806907616616933
+      Play 1st Move_8: -4425689498751903114
+      Play 1st Move_9: -8695232980777118988
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

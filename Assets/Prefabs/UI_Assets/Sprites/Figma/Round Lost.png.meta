@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 79e5db7880598494a8af99ac4f8b4fd6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1058205741454018319
+    second: Round Lost_0
+  - first:
+      213: -116475976394870893
+    second: Round Lost_1
+  - first:
+      213: -5553409795036766570
+    second: Round Lost_2
+  - first:
+      213: 8192925174475827264
+    second: Round Lost_3
+  - first:
+      213: -968098756482675767
+    second: Round Lost_4
+  - first:
+      213: 2787875937808258143
+    second: Round Lost_5
+  - first:
+      213: 1386942488593849589
+    second: Round Lost_6
+  - first:
+      213: -7315749440992870069
+    second: Round Lost_7
+  - first:
+      213: 3512346930018245529
+    second: Round Lost_8
+  - first:
+      213: -4272312269666588878
+    second: Round Lost_9
+  - first:
+      213: -773075197817135017
+    second: Round Lost_10
+  - first:
+      213: 8292188983783122614
+    second: Round Lost_11
+  - first:
+      213: 5509829222739156209
+    second: Round Lost_12
+  - first:
+      213: -29188651600654659
+    second: Round Lost_13
+  - first:
+      213: 2211265095877881696
+    second: Round Lost_14
+  - first:
+      213: 2170807290546467344
+    second: Round Lost_15
+  - first:
+      213: -2141175826789663881
+    second: Round Lost_16
+  - first:
+      213: 6596986159531459872
+    second: Round Lost_17
+  - first:
+      213: -5126942114694547236
+    second: Round Lost_18
+  - first:
+      213: -5982720301806452515
+    second: Round Lost_19
+  - first:
+      213: 4194814779013759888
+    second: Round Lost_20
+  - first:
+      213: 5289152691296062764
+    second: Round Lost_21
+  - first:
+      213: 7934467709004850380
+    second: Round Lost_22
+  - first:
+      213: -322834541475863023
+    second: Round Lost_23
+  - first:
+      213: -4035086031087802202
+    second: Round Lost_24
+  - first:
+      213: -1837125197842801676
+    second: Round Lost_25
+  - first:
+      213: 7389344614836001410
+    second: Round Lost_26
+  - first:
+      213: -6826607113621081264
+    second: Round Lost_27
+  - first:
+      213: -2741628608834180999
+    second: Round Lost_28
+  - first:
+      213: 9108079513776405345
+    second: Round Lost_29
+  - first:
+      213: -3499402112164475780
+    second: Round Lost_30
+  - first:
+      213: -4427970569711138633
+    second: Round Lost_31
+  - first:
+      213: -2361134720510776315
+    second: Round Lost_32
+  - first:
+      213: 435449840704536562
+    second: Round Lost_33
+  - first:
+      213: -288572450646375125
+    second: Round Lost_34
+  - first:
+      213: 3492673370289677205
+    second: Round Lost_35
+  - first:
+      213: 2912237577735105902
+    second: Round Lost_36
+  - first:
+      213: -8999233025268851034
+    second: Round Lost_37
+  - first:
+      213: 5742104087477343308
+    second: Round Lost_38
+  - first:
+      213: 8547581141991559757
+    second: Round Lost_39
+  - first:
+      213: -4067088985259848747
+    second: Round Lost_40
+  - first:
+      213: -8263911710898726011
+    second: Round Lost_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Round Lost_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 1301
+        height: 756
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0745a6e3808fae00800000000000000
+      internalID: 1058205741454018319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_1
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 681
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fed1277b1326ef0800000000000000
+      internalID: -116475976394870893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_2
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 675
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e98a2f6335ee2b0800000000000000
+      internalID: -5553409795036766570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_3
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 674
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048acf7c90e13b170800000000000000
+      internalID: 8192925174475827264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_4
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 675
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb4a586f4f9092f0800000000000000
+      internalID: -968098756482675767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_5
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 667
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f549be6056680b620800000000000000
+      internalID: 2787875937808258143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_6
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 663
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc588458d86f3310800000000000000
+      internalID: 1386942488593849589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_7
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 667
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b418bd7d4ac397a90800000000000000
+      internalID: -7315749440992870069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_8
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 673
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bdba37cec5eb030800000000000000
+      internalID: 3512346930018245529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_9
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 670
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237eafc50a2b5b4c0800000000000000
+      internalID: -4272312269666588878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_10
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 671
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750e179143c7545f0800000000000000
+      internalID: -773075197817135017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_11
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 655
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6ecc462f5c31370800000000000000
+      internalID: 8292188983783122614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_12
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 666
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc1f6a5c78d67c40800000000000000
+      internalID: 5509829222739156209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_13
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 672
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbeced5731d489ff0800000000000000
+      internalID: -29188651600654659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_14
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 659
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f650093edffae10800000000000000
+      internalID: 2211265095877881696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_15
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 660
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012b9d4bab1402e10800000000000000
+      internalID: 2170807290546467344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_16
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 665
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b7c821ee30942e0800000000000000
+      internalID: -2141175826789663881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_17
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 651
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0258a03b5f33d8b50800000000000000
+      internalID: 6596986159531459872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_18
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 663
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd834a57f4179d8b0800000000000000
+      internalID: -5126942114694547236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_19
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 663
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd00f44559b19fca0800000000000000
+      internalID: -5982720301806452515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_20
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 664
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0938ca101d9f63a30800000000000000
+      internalID: 4194814779013759888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_21
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 654
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dc08f7958d66940800000000000000
+      internalID: 5289152691296062764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_22
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 661
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4aa0db754ec1e60800000000000000
+      internalID: 7934467709004850380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_23
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 470
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116ea1ae1bf058bf0800000000000000
+      internalID: -322834541475863023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_24
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 446
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8eede22ae7008c0800000000000000
+      internalID: -4035086031087802202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_25
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 441
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb19a6bd583186e0800000000000000
+      internalID: -1837125197842801676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_26
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 92
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ade3ad6c93c8660800000000000000
+      internalID: 7389344614836001410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_27
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 88
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053f573cff40341a0800000000000000
+      internalID: -6826607113621081264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_28
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978e3685e47c3f9d0800000000000000
+      internalID: -2741628608834180999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_29
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 95
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bb7a4af06666e70800000000000000
+      internalID: 9108079513776405345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_30
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 88
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c4f22d150af6fc0800000000000000
+      internalID: -3499402112164475780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_31
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 87
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8cb7c2a30bc82c0800000000000000
+      internalID: -4427970569711138633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_32
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 93
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c2d154b709b3fd0800000000000000
+      internalID: -2361134720510776315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_33
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 79
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffb1b0b2570b0600800000000000000
+      internalID: 435449840704536562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_34
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 81
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25424392e8cefbf0800000000000000
+      internalID: -288572450646375125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_35
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 81
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5932590ece7787030800000000000000
+      internalID: 3492673370289677205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_36
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 78
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6de172b5a85a6820800000000000000
+      internalID: 2912237577735105902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_37
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 74
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aed2e55e3d4c1380800000000000000
+      internalID: -8999233025268851034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_38
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 84
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44d76d9e3d00bf40800000000000000
+      internalID: 5742104087477343308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_39
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 78
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d421c39f2cb1f9670800000000000000
+      internalID: 8547581141991559757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_40
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 79
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbcea3cd1cce87c0800000000000000
+      internalID: -4067088985259848747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Lost_41
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 78
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bd0b04510b05d80800000000000000
+      internalID: -8263911710898726011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Round Lost_0: 1058205741454018319
+      Round Lost_1: -116475976394870893
+      Round Lost_10: -773075197817135017
+      Round Lost_11: 8292188983783122614
+      Round Lost_12: 5509829222739156209
+      Round Lost_13: -29188651600654659
+      Round Lost_14: 2211265095877881696
+      Round Lost_15: 2170807290546467344
+      Round Lost_16: -2141175826789663881
+      Round Lost_17: 6596986159531459872
+      Round Lost_18: -5126942114694547236
+      Round Lost_19: -5982720301806452515
+      Round Lost_2: -5553409795036766570
+      Round Lost_20: 4194814779013759888
+      Round Lost_21: 5289152691296062764
+      Round Lost_22: 7934467709004850380
+      Round Lost_23: -322834541475863023
+      Round Lost_24: -4035086031087802202
+      Round Lost_25: -1837125197842801676
+      Round Lost_26: 7389344614836001410
+      Round Lost_27: -6826607113621081264
+      Round Lost_28: -2741628608834180999
+      Round Lost_29: 9108079513776405345
+      Round Lost_3: 8192925174475827264
+      Round Lost_30: -3499402112164475780
+      Round Lost_31: -4427970569711138633
+      Round Lost_32: -2361134720510776315
+      Round Lost_33: 435449840704536562
+      Round Lost_34: -288572450646375125
+      Round Lost_35: 3492673370289677205
+      Round Lost_36: 2912237577735105902
+      Round Lost_37: -8999233025268851034
+      Round Lost_38: 5742104087477343308
+      Round Lost_39: 8547581141991559757
+      Round Lost_4: -968098756482675767
+      Round Lost_40: -4067088985259848747
+      Round Lost_41: -8263911710898726011
+      Round Lost_5: 2787875937808258143
+      Round Lost_6: 1386942488593849589
+      Round Lost_7: -7315749440992870069
+      Round Lost_8: 3512346930018245529
+      Round Lost_9: -4272312269666588878
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

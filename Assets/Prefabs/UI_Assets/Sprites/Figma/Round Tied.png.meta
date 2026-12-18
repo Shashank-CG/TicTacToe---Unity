@@ -1,0 +1,1937 @@
+fileFormatVersion: 2
+guid: 12ebbbb26d776c64b9c9cb93616d5054
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2182078423566971426
+    second: Round Tied_0
+  - first:
+      213: -5909029875414783350
+    second: Round Tied_1
+  - first:
+      213: -7266649754827012484
+    second: Round Tied_2
+  - first:
+      213: -341060122844120330
+    second: Round Tied_3
+  - first:
+      213: -5034191973989238175
+    second: Round Tied_4
+  - first:
+      213: 8565835373739355285
+    second: Round Tied_5
+  - first:
+      213: 691333783612763861
+    second: Round Tied_6
+  - first:
+      213: 7660767769530325038
+    second: Round Tied_7
+  - first:
+      213: -8859769042334852769
+    second: Round Tied_8
+  - first:
+      213: -4650031388347680535
+    second: Round Tied_9
+  - first:
+      213: 709058686863712061
+    second: Round Tied_10
+  - first:
+      213: -7689824082440236634
+    second: Round Tied_11
+  - first:
+      213: 7115044057716770892
+    second: Round Tied_12
+  - first:
+      213: 4720828615281359802
+    second: Round Tied_13
+  - first:
+      213: 6895922097833660981
+    second: Round Tied_14
+  - first:
+      213: -6678626679837363474
+    second: Round Tied_15
+  - first:
+      213: 3603223779907946929
+    second: Round Tied_16
+  - first:
+      213: 2662957943502057704
+    second: Round Tied_17
+  - first:
+      213: 3515391122626411692
+    second: Round Tied_18
+  - first:
+      213: 9038404731579722931
+    second: Round Tied_19
+  - first:
+      213: 5254898484781246878
+    second: Round Tied_20
+  - first:
+      213: -1671026593760505620
+    second: Round Tied_21
+  - first:
+      213: 951003909453244898
+    second: Round Tied_22
+  - first:
+      213: -1424007508363703230
+    second: Round Tied_23
+  - first:
+      213: -7132077251599540344
+    second: Round Tied_24
+  - first:
+      213: 8417263683563575883
+    second: Round Tied_25
+  - first:
+      213: -9087127986177588415
+    second: Round Tied_26
+  - first:
+      213: 4855624912606983228
+    second: Round Tied_27
+  - first:
+      213: 4988171056449475139
+    second: Round Tied_28
+  - first:
+      213: -6110441375208437674
+    second: Round Tied_29
+  - first:
+      213: -1918318340310834048
+    second: Round Tied_30
+  - first:
+      213: 5654951430135397308
+    second: Round Tied_31
+  - first:
+      213: -2233161505203989708
+    second: Round Tied_32
+  - first:
+      213: -2959808069223960045
+    second: Round Tied_33
+  - first:
+      213: -9147531228229996434
+    second: Round Tied_34
+  - first:
+      213: 205759362325145414
+    second: Round Tied_35
+  - first:
+      213: -7354248833295333925
+    second: Round Tied_36
+  - first:
+      213: -5939237171817947982
+    second: Round Tied_37
+  - first:
+      213: 5109456303489601651
+    second: Round Tied_38
+  - first:
+      213: -8661472867857232681
+    second: Round Tied_39
+  - first:
+      213: -7280280750303689389
+    second: Round Tied_40
+  - first:
+      213: 6035741368637582071
+    second: Round Tied_41
+  - first:
+      213: -2541799488521949662
+    second: Round Tied_42
+  - first:
+      213: -8619974059656664634
+    second: Round Tied_43
+  - first:
+      213: 7535110394504139929
+    second: Round Tied_44
+  - first:
+      213: -5085024361582080012
+    second: Round Tied_45
+  - first:
+      213: 6061081740509828704
+    second: Round Tied_46
+  - first:
+      213: -2264234722544643631
+    second: Round Tied_47
+  - first:
+      213: 3705693749771757147
+    second: Round Tied_48
+  - first:
+      213: -4340069563913087268
+    second: Round Tied_49
+  - first:
+      213: 469809893982795976
+    second: Round Tied_50
+  - first:
+      213: 6039241976407609037
+    second: Round Tied_51
+  - first:
+      213: 5133980217742915808
+    second: Round Tied_52
+  - first:
+      213: 7835060888224701816
+    second: Round Tied_53
+  - first:
+      213: 2957643570925443710
+    second: Round Tied_54
+  - first:
+      213: -1223053614152968827
+    second: Round Tied_55
+  - first:
+      213: -8592915290073683491
+    second: Round Tied_56
+  - first:
+      213: 5919415873875675987
+    second: Round Tied_57
+  - first:
+      213: -5267539367963868438
+    second: Round Tied_58
+  - first:
+      213: 1439712505310851402
+    second: Round Tied_59
+  - first:
+      213: 1730478662264641021
+    second: Round Tied_60
+  - first:
+      213: -2105774767405394104
+    second: Round Tied_61
+  - first:
+      213: 5842429263463275980
+    second: Round Tied_62
+  - first:
+      213: 8702645167308504658
+    second: Round Tied_63
+  - first:
+      213: -6133595063720570346
+    second: Round Tied_64
+  - first:
+      213: -7014478922177644426
+    second: Round Tied_65
+  - first:
+      213: 1027419056520414770
+    second: Round Tied_66
+  - first:
+      213: -6624201949288069994
+    second: Round Tied_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Round Tied_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1344
+        height: 755
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222f0ccd3cc484e10800000000000000
+      internalID: 2182078423566971426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_1
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 717
+        width: 121
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a2bbcb2a8eefda0800000000000000
+      internalID: -5909029875414783350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_2
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 716
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c764b506c8ca72b90800000000000000
+      internalID: -7266649754827012484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_3
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 708
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa33d210af444bf0800000000000000
+      internalID: -341060122844120330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_4
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 703
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16abf3b6215f22ab0800000000000000
+      internalID: -5034191973989238175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_5
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 705
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ca53083e5ffd670800000000000000
+      internalID: 8565835373739355285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_6
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 696
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de2771d96c189900800000000000000
+      internalID: 691333783612763861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_7
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 696
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28dd99a2b3805a60800000000000000
+      internalID: 7660767769530325038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_8
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 678
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59d0af3ff6cb0580800000000000000
+      internalID: -8859769042334852769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_9
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 675
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8be17d615c77fb0800000000000000
+      internalID: -4650031388347680535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_10
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 559
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f9a637e1517d900800000000000000
+      internalID: 709058686863712061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_11
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 565
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1d7ec4db1484590800000000000000
+      internalID: -7689824082440236634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_12
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 541
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4846759fd6bdb260800000000000000
+      internalID: 7115044057716770892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_13
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 538
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb38531d90c38140800000000000000
+      internalID: 4720828615281359802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_14
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 526
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5325420ac9c33bf50800000000000000
+      internalID: 6895922097833660981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_15
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 533
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2f8d86b60c053a0800000000000000
+      internalID: -6678626679837363474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_16
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 527
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b947a7efe8310230800000000000000
+      internalID: 3603223779907946929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_17
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 507
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0be32042ab4f420800000000000000
+      internalID: 2662957943502057704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_18
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 516
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac75b6c99d29c030800000000000000
+      internalID: 3515391122626411692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_19
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 515
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bce402473dde6d70800000000000000
+      internalID: 9038404731579722931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_20
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 489
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99ef1c84562de840800000000000000
+      internalID: 5254898484781246878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_21
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 501
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce09cac9a225fc8e0800000000000000
+      internalID: -1671026593760505620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_22
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 502
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9e7fa5405a23d00800000000000000
+      internalID: 951003909453244898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_23
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 494
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c0e7247b8ec3ce0800000000000000
+      internalID: -1424007508363703230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_24
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 496
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fd3cbe685c50d90800000000000000
+      internalID: -7132077251599540344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_25
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 500
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a5a9f39b020d470800000000000000
+      internalID: 8417263683563575883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_26
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 495
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143cf530e3904e180800000000000000
+      internalID: -9087127986177588415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_27
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 480
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34f97eb125a26340800000000000000
+      internalID: 4855624912606983228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_28
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 462
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3425e8ab52b893540800000000000000
+      internalID: 4988171056449475139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_29
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 473
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6580ad991f9533ba0800000000000000
+      internalID: -6110441375208437674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_30
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 476
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084e7a712a3c065e0800000000000000
+      internalID: -1918318340310834048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_31
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 468
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbbe4f4d5c6a7e40800000000000000
+      internalID: 5654951430135397308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_32
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 473
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4335d3c51773201e0800000000000000
+      internalID: -2233161505203989708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_33
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 453
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31232962e36ace6d0800000000000000
+      internalID: -2959808069223960045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_34
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 446
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60fe8940d07d0180800000000000000
+      internalID: -9147531228229996434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_35
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 446
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647e994cc010bd200800000000000000
+      internalID: 205759362325145414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_36
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 459
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5c99d86a570f990800000000000000
+      internalID: -7354248833295333925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_37
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 455
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcdef87247939da0800000000000000
+      internalID: -5939237171817947982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_38
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 447
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370d0ecdf6f68e640800000000000000
+      internalID: 5109456303489601651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_39
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 421
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc8faf21544cc780800000000000000
+      internalID: -8661472867857232681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_40
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 414
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355c80dea3f37fa90800000000000000
+      internalID: -7280280750303689389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_41
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 400
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fae5c9cbc243c350800000000000000
+      internalID: 6035741368637582071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_42
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 426
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e216c05d6b9bcd0800000000000000
+      internalID: -2541799488521949662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_43
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 415
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c925196343bf5880800000000000000
+      internalID: -8619974059656664634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_44
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 416
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994d5c72bf6129860800000000000000
+      internalID: 7535110394504139929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_45
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 405
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff41b5e84d5e69b0800000000000000
+      internalID: -5085024361582080012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_46
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 399
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066d1b1eab94d1450800000000000000
+      internalID: 6061081740509828704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_47
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 393
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d11f9a2482d390e0800000000000000
+      internalID: -2264234722544643631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_48
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 387
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56e781f4d44d6330800000000000000
+      internalID: 3705693749771757147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_49
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 393
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6d97ee9b9f4c3c0800000000000000
+      internalID: -4340069563913087268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_50
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 384
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8fec20c99158600800000000000000
+      internalID: 469809893982795976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_51
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 367
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce476c8492bfc350800000000000000
+      internalID: 6039241976407609037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_52
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 342
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8f27a9ecf8f3740800000000000000
+      internalID: 5133980217742915808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_53
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 351
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d903cad5abbbc60800000000000000
+      internalID: 7835060888224701816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_54
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a9a315829ab0920800000000000000
+      internalID: 2957643570925443710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_55
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 334
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585972bc737d60fe0800000000000000
+      internalID: -1223053614152968827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_56
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9a2262215dfb880800000000000000
+      internalID: -8592915290073683491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_57
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 321
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b0b28ff5df52250800000000000000
+      internalID: 5919415873875675987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_58
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 305
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2c02c7ad0f5e6b0800000000000000
+      internalID: -5267539367963868438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_59
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41bdb945e2eaf310800000000000000
+      internalID: 1439712505310851402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_60
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 282
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df55da3cc25e30810800000000000000
+      internalID: 1730478662264641021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_61
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 243
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84712d38109c6c2e0800000000000000
+      internalID: -2105774767405394104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_62
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 240
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd531ae57a741150800000000000000
+      internalID: 5842429263463275980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_63
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 228
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e71bbcba106c870800000000000000
+      internalID: 8702645167308504658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_64
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 216
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61298d669c711eaa0800000000000000
+      internalID: -6133595063720570346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_65
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 66
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678f227a59097ae90800000000000000
+      internalID: -7014478922177644426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_66
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 73
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236cd5b3030224e00800000000000000
+      internalID: 1027419056520414770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Round Tied_67
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 62
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6940c347c6b1214a0800000000000000
+      internalID: -6624201949288069994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Round Tied_0: 2182078423566971426
+      Round Tied_1: -5909029875414783350
+      Round Tied_10: 709058686863712061
+      Round Tied_11: -7689824082440236634
+      Round Tied_12: 7115044057716770892
+      Round Tied_13: 4720828615281359802
+      Round Tied_14: 6895922097833660981
+      Round Tied_15: -6678626679837363474
+      Round Tied_16: 3603223779907946929
+      Round Tied_17: 2662957943502057704
+      Round Tied_18: 3515391122626411692
+      Round Tied_19: 9038404731579722931
+      Round Tied_2: -7266649754827012484
+      Round Tied_20: 5254898484781246878
+      Round Tied_21: -1671026593760505620
+      Round Tied_22: 951003909453244898
+      Round Tied_23: -1424007508363703230
+      Round Tied_24: -7132077251599540344
+      Round Tied_25: 8417263683563575883
+      Round Tied_26: -9087127986177588415
+      Round Tied_27: 4855624912606983228
+      Round Tied_28: 4988171056449475139
+      Round Tied_29: -6110441375208437674
+      Round Tied_3: -341060122844120330
+      Round Tied_30: -1918318340310834048
+      Round Tied_31: 5654951430135397308
+      Round Tied_32: -2233161505203989708
+      Round Tied_33: -2959808069223960045
+      Round Tied_34: -9147531228229996434
+      Round Tied_35: 205759362325145414
+      Round Tied_36: -7354248833295333925
+      Round Tied_37: -5939237171817947982
+      Round Tied_38: 5109456303489601651
+      Round Tied_39: -8661472867857232681
+      Round Tied_4: -5034191973989238175
+      Round Tied_40: -7280280750303689389
+      Round Tied_41: 6035741368637582071
+      Round Tied_42: -2541799488521949662
+      Round Tied_43: -8619974059656664634
+      Round Tied_44: 7535110394504139929
+      Round Tied_45: -5085024361582080012
+      Round Tied_46: 6061081740509828704
+      Round Tied_47: -2264234722544643631
+      Round Tied_48: 3705693749771757147
+      Round Tied_49: -4340069563913087268
+      Round Tied_5: 8565835373739355285
+      Round Tied_50: 469809893982795976
+      Round Tied_51: 6039241976407609037
+      Round Tied_52: 5133980217742915808
+      Round Tied_53: 7835060888224701816
+      Round Tied_54: 2957643570925443710
+      Round Tied_55: -1223053614152968827
+      Round Tied_56: -8592915290073683491
+      Round Tied_57: 5919415873875675987
+      Round Tied_58: -5267539367963868438
+      Round Tied_59: 1439712505310851402
+      Round Tied_6: 691333783612763861
+      Round Tied_60: 1730478662264641021
+      Round Tied_61: -2105774767405394104
+      Round Tied_62: 5842429263463275980
+      Round Tied_63: 8702645167308504658
+      Round Tied_64: -6133595063720570346
+      Round Tied_65: -7014478922177644426
+      Round Tied_66: 1027419056520414770
+      Round Tied_67: -6624201949288069994
+      Round Tied_7: 7660767769530325038
+      Round Tied_8: -8859769042334852769
+      Round Tied_9: -4650031388347680535
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

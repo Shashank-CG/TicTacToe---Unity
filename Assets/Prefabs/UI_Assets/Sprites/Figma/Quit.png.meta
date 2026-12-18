@@ -1,0 +1,3055 @@
+fileFormatVersion: 2
+guid: 6fe1088dba3ed6345bf1a01b45350058
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -121550713077426955
+    second: Quit_0
+  - first:
+      213: 223920669891790421
+    second: Quit_1
+  - first:
+      213: 8043252216654102714
+    second: Quit_2
+  - first:
+      213: -6785389222039301044
+    second: Quit_3
+  - first:
+      213: 1526085760574542656
+    second: Quit_4
+  - first:
+      213: -5875845347016656407
+    second: Quit_5
+  - first:
+      213: 5076748471295259437
+    second: Quit_6
+  - first:
+      213: -9099961264558706417
+    second: Quit_7
+  - first:
+      213: -6233667942767121944
+    second: Quit_8
+  - first:
+      213: 8988194820223025256
+    second: Quit_9
+  - first:
+      213: -4692791114217423672
+    second: Quit_10
+  - first:
+      213: -2608717477129626800
+    second: Quit_11
+  - first:
+      213: -7520453401562878767
+    second: Quit_12
+  - first:
+      213: -9147443635982722403
+    second: Quit_13
+  - first:
+      213: -1763543109159704932
+    second: Quit_14
+  - first:
+      213: -4392709716312484314
+    second: Quit_15
+  - first:
+      213: 880441593764964508
+    second: Quit_16
+  - first:
+      213: -2686111639864631569
+    second: Quit_17
+  - first:
+      213: -6441165517735356258
+    second: Quit_18
+  - first:
+      213: 1529230058538720808
+    second: Quit_19
+  - first:
+      213: -7574823624729311941
+    second: Quit_20
+  - first:
+      213: -8276472143311738200
+    second: Quit_21
+  - first:
+      213: 8126762846960752742
+    second: Quit_22
+  - first:
+      213: -2089618426853017317
+    second: Quit_23
+  - first:
+      213: -2903380787731625152
+    second: Quit_24
+  - first:
+      213: -2405389474882579928
+    second: Quit_25
+  - first:
+      213: 6011217264884598275
+    second: Quit_26
+  - first:
+      213: 7303044480457604546
+    second: Quit_27
+  - first:
+      213: -7022599895401927403
+    second: Quit_28
+  - first:
+      213: 7074665200850889051
+    second: Quit_29
+  - first:
+      213: -2658679333614161842
+    second: Quit_30
+  - first:
+      213: 666448945270236164
+    second: Quit_31
+  - first:
+      213: 5609199079118507492
+    second: Quit_32
+  - first:
+      213: -9157057936332264906
+    second: Quit_33
+  - first:
+      213: -8797405171296454543
+    second: Quit_34
+  - first:
+      213: 2466413507192237246
+    second: Quit_35
+  - first:
+      213: 8611587386693331958
+    second: Quit_36
+  - first:
+      213: 290709903968686631
+    second: Quit_37
+  - first:
+      213: 5115013328168263949
+    second: Quit_38
+  - first:
+      213: -6257991795824157813
+    second: Quit_39
+  - first:
+      213: -849510311205918328
+    second: Quit_40
+  - first:
+      213: -3522452276942475017
+    second: Quit_41
+  - first:
+      213: -8615803842408948401
+    second: Quit_42
+  - first:
+      213: 6090996613721361760
+    second: Quit_43
+  - first:
+      213: -8173552159454855575
+    second: Quit_44
+  - first:
+      213: -7056535304484947856
+    second: Quit_45
+  - first:
+      213: 6887871928765173925
+    second: Quit_46
+  - first:
+      213: 1941948895422140170
+    second: Quit_47
+  - first:
+      213: -1672881526375526919
+    second: Quit_48
+  - first:
+      213: 2663810013959753414
+    second: Quit_49
+  - first:
+      213: 4886064740056893391
+    second: Quit_50
+  - first:
+      213: 1526760463543180695
+    second: Quit_51
+  - first:
+      213: -6569110462916830045
+    second: Quit_52
+  - first:
+      213: 6742074182652473989
+    second: Quit_53
+  - first:
+      213: 4416662117976330922
+    second: Quit_54
+  - first:
+      213: -7532258326216493049
+    second: Quit_55
+  - first:
+      213: 8450796332133382348
+    second: Quit_56
+  - first:
+      213: -8451554683393189388
+    second: Quit_57
+  - first:
+      213: -6759830832982123872
+    second: Quit_58
+  - first:
+      213: 4390826760389530787
+    second: Quit_59
+  - first:
+      213: -181951856053073420
+    second: Quit_60
+  - first:
+      213: 6096539980102999558
+    second: Quit_61
+  - first:
+      213: -3370938498246517120
+    second: Quit_62
+  - first:
+      213: -2722163150761616883
+    second: Quit_63
+  - first:
+      213: 7848270004784124433
+    second: Quit_64
+  - first:
+      213: -757002181344179258
+    second: Quit_65
+  - first:
+      213: -694485698100343300
+    second: Quit_66
+  - first:
+      213: 2622762032343727660
+    second: Quit_67
+  - first:
+      213: 4297988778193754481
+    second: Quit_68
+  - first:
+      213: 5843267844933904620
+    second: Quit_69
+  - first:
+      213: 273533111962048277
+    second: Quit_70
+  - first:
+      213: -3889799427629591513
+    second: Quit_71
+  - first:
+      213: 394290297417374621
+    second: Quit_72
+  - first:
+      213: -8228410864117201583
+    second: Quit_73
+  - first:
+      213: -165113954025259753
+    second: Quit_74
+  - first:
+      213: -7726778079823114387
+    second: Quit_75
+  - first:
+      213: 903132919446251057
+    second: Quit_76
+  - first:
+      213: -566202860838076682
+    second: Quit_77
+  - first:
+      213: -1092030207030841480
+    second: Quit_78
+  - first:
+      213: 236595281985106689
+    second: Quit_79
+  - first:
+      213: -38694576761180482
+    second: Quit_80
+  - first:
+      213: -7022771081102035240
+    second: Quit_81
+  - first:
+      213: 6620472237324846965
+    second: Quit_82
+  - first:
+      213: -4725079503777002738
+    second: Quit_83
+  - first:
+      213: 1559353411284234587
+    second: Quit_84
+  - first:
+      213: 1823797638941136711
+    second: Quit_85
+  - first:
+      213: -283011423782068078
+    second: Quit_86
+  - first:
+      213: 3043991546040136661
+    second: Quit_87
+  - first:
+      213: -1657837188007677045
+    second: Quit_88
+  - first:
+      213: 6418077196405216954
+    second: Quit_89
+  - first:
+      213: -133548867334684366
+    second: Quit_90
+  - first:
+      213: 9131445776481441782
+    second: Quit_91
+  - first:
+      213: 6456472378693667621
+    second: Quit_92
+  - first:
+      213: 1478373788473337581
+    second: Quit_93
+  - first:
+      213: -1222043072483017101
+    second: Quit_94
+  - first:
+      213: -5704227533435416689
+    second: Quit_95
+  - first:
+      213: 3284958862827363413
+    second: Quit_96
+  - first:
+      213: 9066523355037997559
+    second: Quit_97
+  - first:
+      213: 4798224466707666702
+    second: Quit_98
+  - first:
+      213: 3111869173408109290
+    second: Quit_99
+  - first:
+      213: -6739972315152332149
+    second: Quit_100
+  - first:
+      213: 4683121075807313476
+    second: Quit_101
+  - first:
+      213: -4055802367177600911
+    second: Quit_102
+  - first:
+      213: -1193104803588590621
+    second: Quit_103
+  - first:
+      213: 8971138971899421768
+    second: Quit_104
+  - first:
+      213: -7266954395173764923
+    second: Quit_105
+  - first:
+      213: 4579303563037415305
+    second: Quit_106
+  - first:
+      213: -489767702409569742
+    second: Quit_107
+  - first:
+      213: 1015053572411999411
+    second: Quit_108
+  - first:
+      213: -6042520859170566434
+    second: Quit_109
+  - first:
+      213: -4931576289247967035
+    second: Quit_110
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Quit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f413dc354a205ef0800000000000000
+      internalID: -121550713077426955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1001
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55684c2b9a68b1300800000000000000
+      internalID: 223920669891790421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_2
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1012
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab08a8ca64f5f9f60800000000000000
+      internalID: 8043252216654102714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_3
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1003
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44559df37475d1a0800000000000000
+      internalID: -6785389222039301044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_4
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1001
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043d3d7e9eebd2510800000000000000
+      internalID: 1526085760574542656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_5
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1015
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9b0f7d9cdc47ea0800000000000000
+      internalID: -5875845347016656407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_6
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1010
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23bf8d36db347640800000000000000
+      internalID: 5076748471295259437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_7
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1012
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01f92c817176b180800000000000000
+      internalID: -9099961264558706417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_8
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1015
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e920af88009d79a0800000000000000
+      internalID: -6233667942767121944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 996
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8604667419b7cbc70800000000000000
+      internalID: 8988194820223025256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_10
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1013
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccf5f7585bdfdeb0800000000000000
+      internalID: -4692791114217423672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_11
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1002
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05bd550b649fbcbd0800000000000000
+      internalID: -2608717477129626800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_12
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1014
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc67f1f97bf1a790800000000000000
+      internalID: -7520453401562878767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_13
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1005
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a97527a70cd0180800000000000000
+      internalID: -9147443635982722403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_14
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1015
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96a278c2e2a687e0800000000000000
+      internalID: -1763543109159704932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_15
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1011
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62699cd59c5f903c0800000000000000
+      internalID: -4392709716312484314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_16
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1010
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98e6d9f6f4f73c00800000000000000
+      internalID: 880441593764964508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_17
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 999
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee93d6f1b309bad0800000000000000
+      internalID: -2686111639864631569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_18
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1003
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9893ef96126c96a0800000000000000
+      internalID: -6441165517735356258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_19
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1018
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82edc03d2aae83510800000000000000
+      internalID: 1529230058538720808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_20
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1015
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35c5c3eb02d0e690800000000000000
+      internalID: -7574823624729311941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_21
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1010
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aaec70bf60142d80800000000000000
+      internalID: -8276472143311738200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_22
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1007
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66810fa70cf08c070800000000000000
+      internalID: 8126762846960752742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_23
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1016
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19b05fac1f2003e0800000000000000
+      internalID: -2089618426853017317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_24
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1015
+        width: 40
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b009b6e8e15b7d0800000000000000
+      internalID: -2903380787731625152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_25
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 1014
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822192354075e9ed0800000000000000
+      internalID: -2405389474882579928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_26
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1017
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306442de0422c6350800000000000000
+      internalID: 6011217264884598275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_27
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1012
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd7d840340a95560800000000000000
+      internalID: 7303044480457604546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_28
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 1018
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d6fda3a96ba8e90800000000000000
+      internalID: -7022599895401927403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_29
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 1016
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59e88954824e2260800000000000000
+      internalID: 7074665200850889051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_30
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 1010
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40714c7b397a1bd0800000000000000
+      internalID: -2658679333614161842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_31
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 933
+        width: 48
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40424c3e8c3bf3900800000000000000
+      internalID: 666448945270236164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 991
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed8e49f7d0e7dd40800000000000000
+      internalID: 5609199079118507492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_33
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1008
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a6e35b2589be080800000000000000
+      internalID: -9157057936332264906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_34
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1006
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178b0bb7b9659e580800000000000000
+      internalID: -8797405171296454543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_35
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1009
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc2b6564067a3220800000000000000
+      internalID: 2466413507192237246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_36
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 999
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb27102a11828770800000000000000
+      internalID: 8611587386693331958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_37
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1010
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722ddbe0e1fc80400800000000000000
+      internalID: 290709903968686631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_38
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1007
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01abde758d2cf640800000000000000
+      internalID: 5115013328168263949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_39
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1003
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b97923e952729a0800000000000000
+      internalID: -6257991795824157813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_40
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1009
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8892a837fdee534f0800000000000000
+      internalID: -849510311205918328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_41
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 1005
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0f39e115cbd1fc0800000000000000
+      internalID: -3522452276942475017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_42
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1011
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dd4c6cd048e6880800000000000000
+      internalID: -8615803842408948401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_43
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1010
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d08f01621978450800000000000000
+      internalID: 6090996613721361760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_44
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 989
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ef096cd95b19e80800000000000000
+      internalID: -8173552159454855575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_45
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1004
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078fb271786221e90800000000000000
+      internalID: -7056535304484947856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_46
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1005
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0de649603a69f50800000000000000
+      internalID: 6887871928765173925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_47
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 997
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f49934b3033fa10800000000000000
+      internalID: 1941948895422140170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_48
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 990
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdc2157d1bb8c8e0800000000000000
+      internalID: -1672881526375526919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_49
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 991
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce033f1811c7f420800000000000000
+      internalID: 2663810013959753414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_50
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 998
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc707ac5ef9cec340800000000000000
+      internalID: 4886064740056893391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_51
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1001
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d1a9e6d84203510800000000000000
+      internalID: 1526760463543180695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_52
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 989
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac5a8fa6d4d5d4a0800000000000000
+      internalID: -6569110462916830045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_53
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 996
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58235528fb8a09d50800000000000000
+      internalID: 6742074182652473989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_54
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 997
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa257eabbc22b4d30800000000000000
+      internalID: 4416662117976330922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_55
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 993
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708336db5fa087790800000000000000
+      internalID: -7532258326216493049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_56
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 994
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8fbf56d72474570800000000000000
+      internalID: 8450796332133382348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_57
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 998
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f95f803bcb06ba80800000000000000
+      internalID: -8451554683393189388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_58
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 998
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa1e5a2ca14032a0800000000000000
+      internalID: -6759830832982123872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_59
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1001
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a41c4bcca95fec30800000000000000
+      internalID: 4390826760389530787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_60
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 980
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9cbbd30c3997df0800000000000000
+      internalID: -181951856053073420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_61
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 958
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e9101afc24b9450800000000000000
+      internalID: 6096539980102999558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_62
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 951
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ed35cbb450831d0800000000000000
+      internalID: -3370938498246517120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_63
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 959
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a123a790fe83ad0800000000000000
+      internalID: -2722163150761616883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_64
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 946
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112d288ccf7aaec60800000000000000
+      internalID: 7848270004784124433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_65
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 766
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbc8ced6869e75f0800000000000000
+      internalID: -757002181344179258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_66
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 771
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdc327efe0bc56f0800000000000000
+      internalID: -694485698100343300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_67
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 751
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2eba342c2ce56420800000000000000
+      internalID: 2622762032343727660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_68
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 735
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1799ad4a50685ab30800000000000000
+      internalID: 4297988778193754481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_69
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 732
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce86fb06525771150800000000000000
+      internalID: 5843267844933904620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_70
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 723
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5171ec48ae8cbc300800000000000000
+      internalID: 273533111962048277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_71
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 721
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724de949708a40ac0800000000000000
+      internalID: -3889799427629591513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_72
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 713
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b12fbbfecc87500800000000000000
+      internalID: 394290297417374621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_73
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 704
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15544524aefcecd80800000000000000
+      internalID: -8228410864117201583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_74
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 702
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d3ddecbb565bdf0800000000000000
+      internalID: -165113954025259753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_75
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 702
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f4edd4648f4c490800000000000000
+      internalID: -7726778079823114387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_76
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 688
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1362e80fa92988c00800000000000000
+      internalID: 903132919446251057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_77
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 685
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6febfe87f717428f0800000000000000
+      internalID: -566202860838076682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_78
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 690
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f2ee1005458d0f0800000000000000
+      internalID: -1092030207030841480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_79
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 680
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103714ac72e884300800000000000000
+      internalID: 236595281985106689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_80
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 664
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe6a69cc77867ff0800000000000000
+      internalID: -38694576761180482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_81
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 672
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6f604f8ea1a8e90800000000000000
+      internalID: -7022771081102035240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_82
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 652
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577451f4c64a0eb50800000000000000
+      internalID: 6620472237324846965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_83
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 644
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b84e1d9352d6eb0800000000000000
+      internalID: -4725079503777002738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_84
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 485
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51f3ee6aafe3a510800000000000000
+      internalID: 1559353411284234587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_85
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 480
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747584b2a4e6f4910800000000000000
+      internalID: 1823797638941136711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_86
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 431
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290a71a0c9a821cf0800000000000000
+      internalID: -283011423782068078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_87
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 405
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3b301fe2e6e3a20800000000000000
+      internalID: 3043991546040136661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_88
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 417
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83be517cdd2ef8e0800000000000000
+      internalID: -1657837188007677045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_89
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 378
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab694c8a437911950800000000000000
+      internalID: 6418077196405216954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_90
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 369
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2314c52430a852ef0800000000000000
+      internalID: -133548867334684366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_91
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 369
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7dae0ad8969be70800000000000000
+      internalID: 9131445776481441782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_92
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 349
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b482aab6ff99950800000000000000
+      internalID: 6456472378693667621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_93
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 350
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6a33bb02d348410800000000000000
+      internalID: 1478373788473337581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_94
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 357
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e3c6cdc4e6a0fe0800000000000000
+      internalID: -1222043072483017101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_95
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 361
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f4497d74386d0b0800000000000000
+      internalID: -5704227533435416689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_96
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 335
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c98986ea4869d20800000000000000
+      internalID: 3284958862827363413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_97
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 344
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f992d474f2c2dd70800000000000000
+      internalID: 9066523355037997559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_98
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 313
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07d2bafab7b69240800000000000000
+      internalID: 4798224466707666702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_99
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 331
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae29a7c96849f2b20800000000000000
+      internalID: 3111869173408109290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_100
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 320
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ac067a3eec672a0800000000000000
+      internalID: -6739972315152332149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_101
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 295
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ed3a36ec9cdf040800000000000000
+      internalID: 4683121075807313476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_102
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 303
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170d0315c35e6b7c0800000000000000
+      internalID: -4055802367177600911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_103
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 277
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e33a42a08d317fe0800000000000000
+      internalID: -1193104803588590621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_104
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 277
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8446ab22d53ef7c70800000000000000
+      internalID: 8971138971899421768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_105
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 256
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c044b4ca77962b90800000000000000
+      internalID: -7266954395173764923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_106
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 262
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98796811454fc8f30800000000000000
+      internalID: 4579303563037415305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_107
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 240
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a1b6b9edef339f0800000000000000
+      internalID: -489767702409569742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_108
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 249
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4cb9b98d1361e00800000000000000
+      internalID: 1015053572411999411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_109
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 252
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede00411b47a42ca0800000000000000
+      internalID: -6042520859170566434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_110
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 216
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8c2a85e758f8bb0800000000000000
+      internalID: -4931576289247967035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Quit_0: -121550713077426955
+      Quit_1: 223920669891790421
+      Quit_10: -4692791114217423672
+      Quit_100: -6739972315152332149
+      Quit_101: 4683121075807313476
+      Quit_102: -4055802367177600911
+      Quit_103: -1193104803588590621
+      Quit_104: 8971138971899421768
+      Quit_105: -7266954395173764923
+      Quit_106: 4579303563037415305
+      Quit_107: -489767702409569742
+      Quit_108: 1015053572411999411
+      Quit_109: -6042520859170566434
+      Quit_11: -2608717477129626800
+      Quit_110: -4931576289247967035
+      Quit_12: -7520453401562878767
+      Quit_13: -9147443635982722403
+      Quit_14: -1763543109159704932
+      Quit_15: -4392709716312484314
+      Quit_16: 880441593764964508
+      Quit_17: -2686111639864631569
+      Quit_18: -6441165517735356258
+      Quit_19: 1529230058538720808
+      Quit_2: 8043252216654102714
+      Quit_20: -7574823624729311941
+      Quit_21: -8276472143311738200
+      Quit_22: 8126762846960752742
+      Quit_23: -2089618426853017317
+      Quit_24: -2903380787731625152
+      Quit_25: -2405389474882579928
+      Quit_26: 6011217264884598275
+      Quit_27: 7303044480457604546
+      Quit_28: -7022599895401927403
+      Quit_29: 7074665200850889051
+      Quit_3: -6785389222039301044
+      Quit_30: -2658679333614161842
+      Quit_31: 666448945270236164
+      Quit_32: 5609199079118507492
+      Quit_33: -9157057936332264906
+      Quit_34: -8797405171296454543
+      Quit_35: 2466413507192237246
+      Quit_36: 8611587386693331958
+      Quit_37: 290709903968686631
+      Quit_38: 5115013328168263949
+      Quit_39: -6257991795824157813
+      Quit_4: 1526085760574542656
+      Quit_40: -849510311205918328
+      Quit_41: -3522452276942475017
+      Quit_42: -8615803842408948401
+      Quit_43: 6090996613721361760
+      Quit_44: -8173552159454855575
+      Quit_45: -7056535304484947856
+      Quit_46: 6887871928765173925
+      Quit_47: 1941948895422140170
+      Quit_48: -1672881526375526919
+      Quit_49: 2663810013959753414
+      Quit_5: -5875845347016656407
+      Quit_50: 4886064740056893391
+      Quit_51: 1526760463543180695
+      Quit_52: -6569110462916830045
+      Quit_53: 6742074182652473989
+      Quit_54: 4416662117976330922
+      Quit_55: -7532258326216493049
+      Quit_56: 8450796332133382348
+      Quit_57: -8451554683393189388
+      Quit_58: -6759830832982123872
+      Quit_59: 4390826760389530787
+      Quit_6: 5076748471295259437
+      Quit_60: -181951856053073420
+      Quit_61: 6096539980102999558
+      Quit_62: -3370938498246517120
+      Quit_63: -2722163150761616883
+      Quit_64: 7848270004784124433
+      Quit_65: -757002181344179258
+      Quit_66: -694485698100343300
+      Quit_67: 2622762032343727660
+      Quit_68: 4297988778193754481
+      Quit_69: 5843267844933904620
+      Quit_7: -9099961264558706417
+      Quit_70: 273533111962048277
+      Quit_71: -3889799427629591513
+      Quit_72: 394290297417374621
+      Quit_73: -8228410864117201583
+      Quit_74: -165113954025259753
+      Quit_75: -7726778079823114387
+      Quit_76: 903132919446251057
+      Quit_77: -566202860838076682
+      Quit_78: -1092030207030841480
+      Quit_79: 236595281985106689
+      Quit_8: -6233667942767121944
+      Quit_80: -38694576761180482
+      Quit_81: -7022771081102035240
+      Quit_82: 6620472237324846965
+      Quit_83: -4725079503777002738
+      Quit_84: 1559353411284234587
+      Quit_85: 1823797638941136711
+      Quit_86: -283011423782068078
+      Quit_87: 3043991546040136661
+      Quit_88: -1657837188007677045
+      Quit_89: 6418077196405216954
+      Quit_9: 8988194820223025256
+      Quit_90: -133548867334684366
+      Quit_91: 9131445776481441782
+      Quit_92: 6456472378693667621
+      Quit_93: 1478373788473337581
+      Quit_94: -1222043072483017101
+      Quit_95: -5704227533435416689
+      Quit_96: 3284958862827363413
+      Quit_97: 9066523355037997559
+      Quit_98: 4798224466707666702
+      Quit_99: 3111869173408109290
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

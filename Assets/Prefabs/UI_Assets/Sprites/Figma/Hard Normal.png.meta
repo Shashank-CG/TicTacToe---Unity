@@ -1,0 +1,2951 @@
+fileFormatVersion: 2
+guid: 41ccc9931d5a2ab4ab3d473cff4ddc3f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8470965424427281388
+    second: Hard Normal_0
+  - first:
+      213: 7081468887852948314
+    second: Hard Normal_1
+  - first:
+      213: 3525555376997861655
+    second: Hard Normal_2
+  - first:
+      213: -7882781437164475666
+    second: Hard Normal_3
+  - first:
+      213: 9073491843333153181
+    second: Hard Normal_4
+  - first:
+      213: 2695958413766654794
+    second: Hard Normal_5
+  - first:
+      213: -2609104956891695573
+    second: Hard Normal_6
+  - first:
+      213: -7971028247703204910
+    second: Hard Normal_7
+  - first:
+      213: 801079838870182618
+    second: Hard Normal_8
+  - first:
+      213: -642832616511446780
+    second: Hard Normal_9
+  - first:
+      213: -5811237959694648977
+    second: Hard Normal_10
+  - first:
+      213: -4072286194856724257
+    second: Hard Normal_11
+  - first:
+      213: -8838526808275039571
+    second: Hard Normal_12
+  - first:
+      213: -653226069554829579
+    second: Hard Normal_13
+  - first:
+      213: -373859203662861720
+    second: Hard Normal_14
+  - first:
+      213: 1477102616837467709
+    second: Hard Normal_15
+  - first:
+      213: -5771927297037158451
+    second: Hard Normal_16
+  - first:
+      213: -1914886657074345674
+    second: Hard Normal_17
+  - first:
+      213: 8461993823029934194
+    second: Hard Normal_18
+  - first:
+      213: 4695265266405395984
+    second: Hard Normal_19
+  - first:
+      213: 258767848433003803
+    second: Hard Normal_20
+  - first:
+      213: -4844353177793857276
+    second: Hard Normal_21
+  - first:
+      213: -7622001320903559147
+    second: Hard Normal_22
+  - first:
+      213: 4304342969868994311
+    second: Hard Normal_23
+  - first:
+      213: -2090407611080850722
+    second: Hard Normal_24
+  - first:
+      213: -7935597918836769737
+    second: Hard Normal_25
+  - first:
+      213: 6116056965228397967
+    second: Hard Normal_26
+  - first:
+      213: -447835737854251138
+    second: Hard Normal_27
+  - first:
+      213: -5977636939695935286
+    second: Hard Normal_28
+  - first:
+      213: -6614968489919830812
+    second: Hard Normal_29
+  - first:
+      213: -7586256069462046170
+    second: Hard Normal_30
+  - first:
+      213: 3771809881067708065
+    second: Hard Normal_31
+  - first:
+      213: -3907941465466365991
+    second: Hard Normal_32
+  - first:
+      213: 4748609727989917023
+    second: Hard Normal_33
+  - first:
+      213: 7713962352820520934
+    second: Hard Normal_34
+  - first:
+      213: 1552875606436748086
+    second: Hard Normal_35
+  - first:
+      213: -3724846339881154784
+    second: Hard Normal_36
+  - first:
+      213: 2805139506488213336
+    second: Hard Normal_37
+  - first:
+      213: 5608305700709185
+    second: Hard Normal_38
+  - first:
+      213: -6607824794502064280
+    second: Hard Normal_39
+  - first:
+      213: 4117952181211986485
+    second: Hard Normal_40
+  - first:
+      213: 444489225148110328
+    second: Hard Normal_41
+  - first:
+      213: 79605416101793137
+    second: Hard Normal_42
+  - first:
+      213: -3328933355257039673
+    second: Hard Normal_43
+  - first:
+      213: 9209498807779354079
+    second: Hard Normal_44
+  - first:
+      213: -8955980224546967380
+    second: Hard Normal_45
+  - first:
+      213: 7636571944616597483
+    second: Hard Normal_46
+  - first:
+      213: 6331156427246285432
+    second: Hard Normal_47
+  - first:
+      213: 766175500038133500
+    second: Hard Normal_48
+  - first:
+      213: 825589865265971195
+    second: Hard Normal_49
+  - first:
+      213: 2146649164230130887
+    second: Hard Normal_50
+  - first:
+      213: 1082137585421618179
+    second: Hard Normal_51
+  - first:
+      213: 5443568295167440593
+    second: Hard Normal_52
+  - first:
+      213: -7874435370779004708
+    second: Hard Normal_53
+  - first:
+      213: -6459647741607605328
+    second: Hard Normal_54
+  - first:
+      213: -5341143107699572218
+    second: Hard Normal_55
+  - first:
+      213: -6789354416827607016
+    second: Hard Normal_56
+  - first:
+      213: -6086226597785601597
+    second: Hard Normal_57
+  - first:
+      213: -1601669061356321663
+    second: Hard Normal_58
+  - first:
+      213: -1674549896164524505
+    second: Hard Normal_59
+  - first:
+      213: -7172820429419589441
+    second: Hard Normal_60
+  - first:
+      213: 7053063206111626597
+    second: Hard Normal_61
+  - first:
+      213: 8643284651856499045
+    second: Hard Normal_62
+  - first:
+      213: -1995844667174073175
+    second: Hard Normal_63
+  - first:
+      213: -8923002604581237145
+    second: Hard Normal_64
+  - first:
+      213: 1430241746598948112
+    second: Hard Normal_65
+  - first:
+      213: -2531945654652120692
+    second: Hard Normal_66
+  - first:
+      213: -4163629272339653123
+    second: Hard Normal_67
+  - first:
+      213: -6405126638311972432
+    second: Hard Normal_68
+  - first:
+      213: 6988284047509641833
+    second: Hard Normal_69
+  - first:
+      213: 2089993097575752786
+    second: Hard Normal_70
+  - first:
+      213: 457784785602870381
+    second: Hard Normal_71
+  - first:
+      213: -6641709088714163743
+    second: Hard Normal_72
+  - first:
+      213: 3890537184247579814
+    second: Hard Normal_73
+  - first:
+      213: 1716604722615468576
+    second: Hard Normal_74
+  - first:
+      213: -6394088331292076536
+    second: Hard Normal_75
+  - first:
+      213: 5665929670819924647
+    second: Hard Normal_76
+  - first:
+      213: -7222854370502969499
+    second: Hard Normal_77
+  - first:
+      213: -3937835176270472301
+    second: Hard Normal_78
+  - first:
+      213: -8516624821243527037
+    second: Hard Normal_79
+  - first:
+      213: -7181894795749042983
+    second: Hard Normal_80
+  - first:
+      213: -3229530092280798403
+    second: Hard Normal_81
+  - first:
+      213: -4237914896772091757
+    second: Hard Normal_82
+  - first:
+      213: 445706140489351142
+    second: Hard Normal_83
+  - first:
+      213: -6781313735341956893
+    second: Hard Normal_84
+  - first:
+      213: -7217116986823195528
+    second: Hard Normal_85
+  - first:
+      213: 7776576586462528773
+    second: Hard Normal_86
+  - first:
+      213: -436954379505913449
+    second: Hard Normal_87
+  - first:
+      213: -5597720456739335759
+    second: Hard Normal_88
+  - first:
+      213: -4804995467862643231
+    second: Hard Normal_89
+  - first:
+      213: -4369383901983340570
+    second: Hard Normal_90
+  - first:
+      213: 1526168111184888026
+    second: Hard Normal_91
+  - first:
+      213: -4664465309179434498
+    second: Hard Normal_92
+  - first:
+      213: -4403863415409140954
+    second: Hard Normal_93
+  - first:
+      213: 1064911986678957487
+    second: Hard Normal_94
+  - first:
+      213: 2235908090213448476
+    second: Hard Normal_95
+  - first:
+      213: -2568626374853523087
+    second: Hard Normal_96
+  - first:
+      213: -100894495576926945
+    second: Hard Normal_97
+  - first:
+      213: -3414583590623560850
+    second: Hard Normal_98
+  - first:
+      213: 1234650443370906821
+    second: Hard Normal_99
+  - first:
+      213: -3218387460445254005
+    second: Hard Normal_100
+  - first:
+      213: -6851236524637113036
+    second: Hard Normal_101
+  - first:
+      213: 6502362876840793124
+    second: Hard Normal_102
+  - first:
+      213: 4398288555537842117
+    second: Hard Normal_103
+  - first:
+      213: -5105585174958505613
+    second: Hard Normal_104
+  - first:
+      213: -6560583239188248105
+    second: Hard Normal_105
+  - first:
+      213: 2800171602765736066
+    second: Hard Normal_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hard Normal_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1050
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414556cd3d5117a80800000000000000
+      internalID: -8470965424427281388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 360
+        width: 172
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b947c2f6e664260800000000000000
+      internalID: 7081468887852948314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_2
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 395
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7190de9afe94de030800000000000000
+      internalID: 3525555376997861655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 389
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeaa4c33c0cba9290800000000000000
+      internalID: -7882781437164475666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_4
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 374
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91e64212c48bed70800000000000000
+      internalID: 9073491843333153181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_5
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 389
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b79cdb4e7f96520800000000000000
+      internalID: 2695958413766654794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_6
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 376
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2672c68dd89acbd0800000000000000
+      internalID: -2609104956891695573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_7
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 379
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dbcb018a08316190800000000000000
+      internalID: -7971028247703204910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_8
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 391
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada95908ed10e1b00800000000000000
+      internalID: 801079838870182618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_9
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 386
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401ecc224233417f0800000000000000
+      internalID: -642832616511446780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_10
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 373
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69722b6dd55a5fa0800000000000000
+      internalID: -5811237959694648977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_11
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 386
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd876db18455c77c0800000000000000
+      internalID: -4072286194856724257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_12
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 392
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daacff642be375580800000000000000
+      internalID: -8838526808275039571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_13
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 390
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6e826c9564fe6f0800000000000000
+      internalID: -653226069554829579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_14
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 386
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a2aa9f809cfcaf0800000000000000
+      internalID: -373859203662861720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_15
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 390
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ea5650109bf7410800000000000000
+      internalID: 1477102616837467709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_16
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 381
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc738be44bef5efa0800000000000000
+      internalID: -5771927297037158451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_17
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 390
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639c2fb1bb4fc65e0800000000000000
+      internalID: -1914886657074345674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_18
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 391
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278bf396c8a0f6570800000000000000
+      internalID: 8461993823029934194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_19
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 388
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ec25a12eee82140800000000000000
+      internalID: 4695265266405395984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_20
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 369
+        width: 98
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d2425bcf3579300800000000000000
+      internalID: 258767848433003803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_21
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 382
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409ff07837665ccb0800000000000000
+      internalID: -4844353177793857276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_22
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 386
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5183cf58e26393690800000000000000
+      internalID: -7622001320903559147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_23
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 390
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707cd7e20291cbb30800000000000000
+      internalID: 4304342969868994311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_24
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 386
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2c0c96a516df2e0800000000000000
+      internalID: -2090407611080850722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_25
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 371
+        width: 49
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cb767ccb71fd190800000000000000
+      internalID: -7935597918836769737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_26
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 387
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f850e76d76990e450800000000000000
+      internalID: 6116056965228397967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_27
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 395
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fe877e4c7f8c9f0800000000000000
+      internalID: -447835737854251138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_28
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 384
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0bb2dcfda2b0da0800000000000000
+      internalID: -5977636939695935286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_29
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 380
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e42dedb439e234a0800000000000000
+      internalID: -6614968489919830812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_30
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 394
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a409c6c4438b690800000000000000
+      internalID: -7586256069462046170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_31
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 393
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae59595a19285430800000000000000
+      internalID: 3771809881067708065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_32
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 378
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d79bdb31f334c9c0800000000000000
+      internalID: -3907941465466365991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_33
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 367
+        width: 68
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55adcd636376e140800000000000000
+      internalID: 4748609727989917023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_34
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 363
+        width: 79
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e78a9ab3ef7d0b60800000000000000
+      internalID: 7713962352820520934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_35
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 375
+        width: 68
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b1806f22cec8510800000000000000
+      internalID: 1552875606436748086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_36
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 388
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027487c2dffae4cc0800000000000000
+      internalID: -3724846339881154784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_37
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 382
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ff4a5d48bdde620800000000000000
+      internalID: 2805139506488213336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_38
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 375
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143251d69bce31000800000000000000
+      internalID: 5608305700709185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_39
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 378
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8679fa1fb5a4c44a0800000000000000
+      internalID: -6607824794502064280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_40
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 382
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a7f23e0b7e52930800000000000000
+      internalID: 4117952181211986485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_41
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 382
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5117368942b2600800000000000000
+      internalID: 444489225148110328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_42
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 386
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dc1f444b0da1100800000000000000
+      internalID: 79605416101793137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_43
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 373
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c474f630c04dc1d0800000000000000
+      internalID: -3328933355257039673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_44
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 380
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd562152f56becf70800000000000000
+      internalID: 9209498807779354079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_45
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 364
+        width: 55
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca07474cf67f5b380800000000000000
+      internalID: -8955980224546967380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_46
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 386
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7169c29bd8af960800000000000000
+      internalID: 7636571944616597483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_47
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 380
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87232770a39ccd750800000000000000
+      internalID: 6331156427246285432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_48
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 375
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf65163de8002aa00800000000000000
+      internalID: 766175500038133500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_49
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 376
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff3759bb95157b00800000000000000
+      internalID: 825589865265971195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_50
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 374
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc735b9a0e6acd10800000000000000
+      internalID: 2146649164230130887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_51
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 382
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c87298666840f00800000000000000
+      internalID: 1082137585421618179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_52
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 382
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6b800f5807b8b40800000000000000
+      internalID: 5443568295167440593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_53
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 385
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd032f530c268b290800000000000000
+      internalID: -7874435370779004708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_54
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 372
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb035b8a98ba56a0800000000000000
+      internalID: -6459647741607605328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_55
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 385
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6028a0364a270e5b0800000000000000
+      internalID: -5341143107699572218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_56
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 385
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818d2c2212e57c1a0800000000000000
+      internalID: -6789354416827607016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_57
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 387
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c97470d721698ba0800000000000000
+      internalID: -6086226597785601597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_58
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 1048
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1848f16897ab5c9e0800000000000000
+      internalID: -1601669061356321663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_59
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 374
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e3278ddbdc2c8e0800000000000000
+      internalID: -1674549896164524505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_60
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 374
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0d7ca92d5057c90800000000000000
+      internalID: -7172820429419589441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_61
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 374
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56549a20e9381e160800000000000000
+      internalID: 7053063206111626597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_62
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 374
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5611e76c89d13f770800000000000000
+      internalID: 8643284651856499045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_63
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 374
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac4b3289d55d44e0800000000000000
+      internalID: -1995844667174073175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_64
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 375
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ecc0048602b2480800000000000000
+      internalID: -8923002604581237145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_65
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 374
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01de6f07a4d39d310800000000000000
+      internalID: 1430241746598948112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_66
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 373
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81ddd787d8bcdcd0800000000000000
+      internalID: -2531945654652120692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_67
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 374
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdd6c59c31d736c0800000000000000
+      internalID: -4163629272339653123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_68
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 373
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1e50e124b6c17a0800000000000000
+      internalID: -6405126638311972432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_69
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 374
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a5751d05f5bf060800000000000000
+      internalID: 6988284047509641833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_70
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 370
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254650426a5210d10800000000000000
+      internalID: 2089993097575752786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_71
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 377
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cff6946d06a5600800000000000000
+      internalID: 457784785602870381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_72
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 374
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e975b9e5c8e3d3a0800000000000000
+      internalID: -6641709088714163743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_73
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 375
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a48684c4f6fdf530800000000000000
+      internalID: 3890537184247579814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_74
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 373
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022c04776ea92d710800000000000000
+      internalID: 1716604722615468576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_75
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 375
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8069dde3a82a347a0800000000000000
+      internalID: -6394088331292076536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_76
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 373
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa4197240d61ae40800000000000000
+      internalID: 5665929670819924647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_77
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 376
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567fac5e73443cb90800000000000000
+      internalID: -7222854370502969499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_78
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 373
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b5c5e45cff959c0800000000000000
+      internalID: -3937835176270472301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_79
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 372
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380418c19dedec980800000000000000
+      internalID: -8516624821243527037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_80
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 378
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4d62d0cb8c45c90800000000000000
+      internalID: -7181894795749042983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_81
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 367
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d332b2aed776e23d0800000000000000
+      internalID: -3229530092280798403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_82
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 372
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3903095dad6ef25c0800000000000000
+      internalID: -4237914896772091757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_83
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 369
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eff3129f577f2600800000000000000
+      internalID: 445706140489351142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_84
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 365
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0277e261fe3e1a0800000000000000
+      internalID: -6781313735341956893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_85
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 366
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87447f1a656a7db90800000000000000
+      internalID: -7217116986823195528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_86
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 362
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50508bc0433fbeb60800000000000000
+      internalID: 7776576586462528773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_87
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 358
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791bf729e40afe9f0800000000000000
+      internalID: -436954379505913449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_88
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 357
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b15d1017e6e052b0800000000000000
+      internalID: -5597720456739335759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_89
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 358
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed6fa6741a315db0800000000000000
+      internalID: -4804995467862643231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_90
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 357
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e709fabd74dc53c0800000000000000
+      internalID: -4369383901983340570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_91
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 357
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad044b6afc90e2510800000000000000
+      internalID: 1526168111184888026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_92
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 360
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef92a33c38d744fb0800000000000000
+      internalID: -4664465309179434498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_93
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 357
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b133d6e8552e2c0800000000000000
+      internalID: -4403863415409140954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_94
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 354
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa50e0b4fc357ce00800000000000000
+      internalID: 1064911986678957487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_95
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 212
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b389bcf8a870f10800000000000000
+      internalID: 2235908090213448476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_96
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 208
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1790826dbe76a5cd0800000000000000
+      internalID: -2568626374853523087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_97
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 195
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f155857adfc899ef0800000000000000
+      internalID: -100894495576926945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_98
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 193
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b3109c056fc90d0800000000000000
+      internalID: -3414583590623560850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_99
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 184
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4c6ea690c522110800000000000000
+      internalID: 1234650443370906821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_100
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 176
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ec69e08adf553d0800000000000000
+      internalID: -3218387460445254005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_101
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 170
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435b2d42ea48be0a0800000000000000
+      internalID: -6851236524637113036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_102
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 152
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42458c2e5980d3a50800000000000000
+      internalID: 6502362876840793124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_103
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 120
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfbf7c532cd90d30800000000000000
+      internalID: 4398288555537842117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_104
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 100
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371091c75515529b0800000000000000
+      internalID: -5105585174958505613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_105
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 0
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d98dccad4024f4a0800000000000000
+      internalID: -6560583239188248105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hard Normal_106
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 0
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288ecfc9c353cd620800000000000000
+      internalID: 2800171602765736066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0d8fb94f3898bd34980031db1081d0fe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hard Normal_0: -8470965424427281388
+      Hard Normal_1: 7081468887852948314
+      Hard Normal_10: -5811237959694648977
+      Hard Normal_100: -3218387460445254005
+      Hard Normal_101: -6851236524637113036
+      Hard Normal_102: 6502362876840793124
+      Hard Normal_103: 4398288555537842117
+      Hard Normal_104: -5105585174958505613
+      Hard Normal_105: -6560583239188248105
+      Hard Normal_106: 2800171602765736066
+      Hard Normal_11: -4072286194856724257
+      Hard Normal_12: -8838526808275039571
+      Hard Normal_13: -653226069554829579
+      Hard Normal_14: -373859203662861720
+      Hard Normal_15: 1477102616837467709
+      Hard Normal_16: -5771927297037158451
+      Hard Normal_17: -1914886657074345674
+      Hard Normal_18: 8461993823029934194
+      Hard Normal_19: 4695265266405395984
+      Hard Normal_2: 3525555376997861655
+      Hard Normal_20: 258767848433003803
+      Hard Normal_21: -4844353177793857276
+      Hard Normal_22: -7622001320903559147
+      Hard Normal_23: 4304342969868994311
+      Hard Normal_24: -2090407611080850722
+      Hard Normal_25: -7935597918836769737
+      Hard Normal_26: 6116056965228397967
+      Hard Normal_27: -447835737854251138
+      Hard Normal_28: -5977636939695935286
+      Hard Normal_29: -6614968489919830812
+      Hard Normal_3: -7882781437164475666
+      Hard Normal_30: -7586256069462046170
+      Hard Normal_31: 3771809881067708065
+      Hard Normal_32: -3907941465466365991
+      Hard Normal_33: 4748609727989917023
+      Hard Normal_34: 7713962352820520934
+      Hard Normal_35: 1552875606436748086
+      Hard Normal_36: -3724846339881154784
+      Hard Normal_37: 2805139506488213336
+      Hard Normal_38: 5608305700709185
+      Hard Normal_39: -6607824794502064280
+      Hard Normal_4: 9073491843333153181
+      Hard Normal_40: 4117952181211986485
+      Hard Normal_41: 444489225148110328
+      Hard Normal_42: 79605416101793137
+      Hard Normal_43: -3328933355257039673
+      Hard Normal_44: 9209498807779354079
+      Hard Normal_45: -8955980224546967380
+      Hard Normal_46: 7636571944616597483
+      Hard Normal_47: 6331156427246285432
+      Hard Normal_48: 766175500038133500
+      Hard Normal_49: 825589865265971195
+      Hard Normal_5: 2695958413766654794
+      Hard Normal_50: 2146649164230130887
+      Hard Normal_51: 1082137585421618179
+      Hard Normal_52: 5443568295167440593
+      Hard Normal_53: -7874435370779004708
+      Hard Normal_54: -6459647741607605328
+      Hard Normal_55: -5341143107699572218
+      Hard Normal_56: -6789354416827607016
+      Hard Normal_57: -6086226597785601597
+      Hard Normal_58: -1601669061356321663
+      Hard Normal_59: -1674549896164524505
+      Hard Normal_6: -2609104956891695573
+      Hard Normal_60: -7172820429419589441
+      Hard Normal_61: 7053063206111626597
+      Hard Normal_62: 8643284651856499045
+      Hard Normal_63: -1995844667174073175
+      Hard Normal_64: -8923002604581237145
+      Hard Normal_65: 1430241746598948112
+      Hard Normal_66: -2531945654652120692
+      Hard Normal_67: -4163629272339653123
+      Hard Normal_68: -6405126638311972432
+      Hard Normal_69: 6988284047509641833
+      Hard Normal_7: -7971028247703204910
+      Hard Normal_70: 2089993097575752786
+      Hard Normal_71: 457784785602870381
+      Hard Normal_72: -6641709088714163743
+      Hard Normal_73: 3890537184247579814
+      Hard Normal_74: 1716604722615468576
+      Hard Normal_75: -6394088331292076536
+      Hard Normal_76: 5665929670819924647
+      Hard Normal_77: -7222854370502969499
+      Hard Normal_78: -3937835176270472301
+      Hard Normal_79: -8516624821243527037
+      Hard Normal_8: 801079838870182618
+      Hard Normal_80: -7181894795749042983
+      Hard Normal_81: -3229530092280798403
+      Hard Normal_82: -4237914896772091757
+      Hard Normal_83: 445706140489351142
+      Hard Normal_84: -6781313735341956893
+      Hard Normal_85: -7217116986823195528
+      Hard Normal_86: 7776576586462528773
+      Hard Normal_87: -436954379505913449
+      Hard Normal_88: -5597720456739335759
+      Hard Normal_89: -4804995467862643231
+      Hard Normal_9: -642832616511446780
+      Hard Normal_90: -4369383901983340570
+      Hard Normal_91: 1526168111184888026
+      Hard Normal_92: -4664465309179434498
+      Hard Normal_93: -4403863415409140954
+      Hard Normal_94: 1064911986678957487
+      Hard Normal_95: 2235908090213448476
+      Hard Normal_96: -2568626374853523087
+      Hard Normal_97: -100894495576926945
+      Hard Normal_98: -3414583590623560850
+      Hard Normal_99: 1234650443370906821
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

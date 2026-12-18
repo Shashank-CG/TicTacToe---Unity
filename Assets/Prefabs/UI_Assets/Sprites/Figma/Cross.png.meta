@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: 88969f0eb213a134fb0378cc586d3a08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8482712648628362555
+    second: Cross_0
+  - first:
+      213: -2574651850837370069
+    second: Cross_1
+  - first:
+      213: 9125700228991883043
+    second: Cross_2
+  - first:
+      213: -547531107328731228
+    second: Cross_3
+  - first:
+      213: 6298007337890667552
+    second: Cross_4
+  - first:
+      213: -59113555057678959
+    second: Cross_5
+  - first:
+      213: 1838728321097833902
+    second: Cross_6
+  - first:
+      213: -4699125682104596830
+    second: Cross_7
+  - first:
+      213: -7177226418052511246
+    second: Cross_8
+  - first:
+      213: -3961628937815981900
+    second: Cross_9
+  - first:
+      213: 1644113489590228603
+    second: Cross_10
+  - first:
+      213: 2569623553223231976
+    second: Cross_11
+  - first:
+      213: 3079594992184211593
+    second: Cross_12
+  - first:
+      213: -3910029673210509627
+    second: Cross_13
+  - first:
+      213: 4215887662832140973
+    second: Cross_14
+  - first:
+      213: -6044373538541639379
+    second: Cross_15
+  - first:
+      213: 6556977963332337976
+    second: Cross_16
+  - first:
+      213: 4364200401738399959
+    second: Cross_17
+  - first:
+      213: 7198928679014132437
+    second: Cross_18
+  - first:
+      213: -5453422798912669312
+    second: Cross_19
+  - first:
+      213: 8498903631013208127
+    second: Cross_20
+  - first:
+      213: 8698560978125127626
+    second: Cross_21
+  - first:
+      213: -442070212071223897
+    second: Cross_22
+  - first:
+      213: -7863189260364151522
+    second: Cross_23
+  - first:
+      213: -621955370346777361
+    second: Cross_24
+  - first:
+      213: -7118100799825429035
+    second: Cross_25
+  - first:
+      213: 3498972330192290940
+    second: Cross_26
+  - first:
+      213: 8869757294638984655
+    second: Cross_27
+  - first:
+      213: -8857983470421346456
+    second: Cross_28
+  - first:
+      213: 4418057117987704616
+    second: Cross_29
+  - first:
+      213: 4056481593361157307
+    second: Cross_30
+  - first:
+      213: 5176189348960832049
+    second: Cross_31
+  - first:
+      213: -441846843735770540
+    second: Cross_32
+  - first:
+      213: -3635012260328487377
+    second: Cross_33
+  - first:
+      213: -4177488245128356489
+    second: Cross_34
+  - first:
+      213: 2354611219904245808
+    second: Cross_35
+  - first:
+      213: -5055645346674584964
+    second: Cross_36
+  - first:
+      213: 5138081035576219647
+    second: Cross_37
+  - first:
+      213: 4336400925031345651
+    second: Cross_38
+  - first:
+      213: -1528721097487275042
+    second: Cross_39
+  - first:
+      213: 4278716221718221704
+    second: Cross_40
+  - first:
+      213: -4829299151380771773
+    second: Cross_41
+  - first:
+      213: -8622081053262892431
+    second: Cross_42
+  - first:
+      213: -1742930922735433228
+    second: Cross_43
+  - first:
+      213: 9020513893779169977
+    second: Cross_44
+  - first:
+      213: 4846863086548690733
+    second: Cross_45
+  - first:
+      213: -7789883450082046460
+    second: Cross_46
+  - first:
+      213: -7878761483761217567
+    second: Cross_47
+  - first:
+      213: 6947071606888150072
+    second: Cross_48
+  - first:
+      213: -194198114420311073
+    second: Cross_49
+  - first:
+      213: -4220500698958185323
+    second: Cross_50
+  - first:
+      213: -6844945434231141367
+    second: Cross_51
+  - first:
+      213: -1227429505245309952
+    second: Cross_52
+  - first:
+      213: 6267569595493541079
+    second: Cross_53
+  - first:
+      213: -8821523115743597522
+    second: Cross_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cross_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dd439e536a8b570800000000000000
+      internalID: 8482712648628362555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1017
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b598268cff44cd0800000000000000
+      internalID: -2574651850837370069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_2
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1016
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32713cb120005ae70800000000000000
+      internalID: 9125700228991883043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_3
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1016
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7d13cdb57c668f0800000000000000
+      internalID: -547531107328731228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_4
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1009
+        width: 46
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cd6c73e44076750800000000000000
+      internalID: 6298007337890667552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_5
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1014
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195606de88cfd2ff0800000000000000
+      internalID: -59113555057678959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_6
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1016
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead9c718aa9748910800000000000000
+      internalID: 1838728321097833902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_7
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 988
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a68d33d61a59ceb0800000000000000
+      internalID: -4699125682104596830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_8
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 986
+        width: 56
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f94e6f699e556c90800000000000000
+      internalID: -7177226418052511246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_9
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 1016
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0029d78777509c0800000000000000
+      internalID: -3961628937815981900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_10
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1016
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b761475028011d610800000000000000
+      internalID: 1644113489590228603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_11
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1006
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e90958d10329a320800000000000000
+      internalID: 2569623553223231976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_12
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 1019
+        width: 18
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9883639345becba20800000000000000
+      internalID: 3079594992184211593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_13
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1009
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c60d0b7ab8ccb9c0800000000000000
+      internalID: -3910029673210509627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_14
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1012
+        width: 58
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2cf0c1e77d18a30800000000000000
+      internalID: 4215887662832140973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_15
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 1011
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2964798a421e1ca0800000000000000
+      internalID: -6044373538541639379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_16
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1014
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8310d70a7b01ffa50800000000000000
+      internalID: 6556977963332337976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_17
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 1018
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d00c329421c09c30800000000000000
+      internalID: 4364200401738399959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_18
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1018
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da6204fd7bb7e360800000000000000
+      internalID: 7198928679014132437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_19
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 1014
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0893bcc9bdc8154b0800000000000000
+      internalID: -5453422798912669312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_20
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1008
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30e1d2c2db22f570800000000000000
+      internalID: 8498903631013208127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_21
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 1005
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acff8366f1f77b870800000000000000
+      internalID: 8698560978125127626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_22
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1008
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad86bbfb737dd9f0800000000000000
+      internalID: -442070212071223897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_23
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 992
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e150456570750e290800000000000000
+      internalID: -7863189260364151522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_24
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1004
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4755cc2ee5e57f0800000000000000
+      internalID: -621955370346777361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_25
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1006
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd3bfe290d673d90800000000000000
+      internalID: -7118100799825429035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_26
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1001
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c744804cbc8de8030800000000000000
+      internalID: 3498972330192290940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_27
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 998
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcde2e6f345b71b70800000000000000
+      internalID: 8869757294638984655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_28
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 990
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867f04b17fe121580800000000000000
+      internalID: -8857983470421346456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_29
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 994
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f0b0b7a87105d30800000000000000
+      internalID: 4418057117987704616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_30
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 996
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcc33a54848b4830800000000000000
+      internalID: 4056481593361157307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_31
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 998
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a88fac9c485d740800000000000000
+      internalID: 5176189348960832049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_32
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 996
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a700af2ae3ed9f0800000000000000
+      internalID: -441846843735770540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_33
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 993
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f264eecbb97dd8dc0800000000000000
+      internalID: -3635012260328487377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_34
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 992
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d11c703949606c0800000000000000
+      internalID: -4177488245128356489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_35
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 988
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030ba82ed624da020800000000000000
+      internalID: 2354611219904245808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_36
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 972
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72da19d75db6d9b0800000000000000
+      internalID: -5055645346674584964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_37
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 986
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff711b8aa712e4740800000000000000
+      internalID: 5138081035576219647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_38
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 990
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd2b248aadfd2c30800000000000000
+      internalID: 4336400925031345651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_39
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 986
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb20a7e244e8cae0800000000000000
+      internalID: -1528721097487275042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_40
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 991
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883573aebbd016b30800000000000000
+      internalID: 4278716221718221704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_41
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 987
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c8adf2202eafcb0800000000000000
+      internalID: -4829299151380771773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_42
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 994
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172b3abb6f6385880800000000000000
+      internalID: -8622081053262892431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_43
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 982
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f98f4a6f8ddfc7e0800000000000000
+      internalID: -1742930922735433228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_44
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 987
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2ee2af79d4f2d70800000000000000
+      internalID: 9020513893779169977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_45
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 985
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2720b42c44834340800000000000000
+      internalID: 4846863086548690733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_46
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 984
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e4a245646c4e390800000000000000
+      internalID: -7789883450082046460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_47
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 984
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef026a8c2409a290800000000000000
+      internalID: -7878761483761217567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_48
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 984
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83435cdb1d4f86060800000000000000
+      internalID: 6947071606888150072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_49
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 980
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb3de508d11e4df0800000000000000
+      internalID: -194198114420311073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_50
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 984
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c3f48b9f4cd65c0800000000000000
+      internalID: -4220500698958185323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_51
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 980
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c88b5c46ed101a0800000000000000
+      internalID: -6844945434231141367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_52
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 983
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00415014e5b47fee0800000000000000
+      internalID: -1227429505245309952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_53
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 982
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d46e601751eaf650800000000000000
+      internalID: 6267569595493541079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cross_54
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 985
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ca434f677a39580800000000000000
+      internalID: -8821523115743597522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cross_0: 8482712648628362555
+      Cross_1: -2574651850837370069
+      Cross_10: 1644113489590228603
+      Cross_11: 2569623553223231976
+      Cross_12: 3079594992184211593
+      Cross_13: -3910029673210509627
+      Cross_14: 4215887662832140973
+      Cross_15: -6044373538541639379
+      Cross_16: 6556977963332337976
+      Cross_17: 4364200401738399959
+      Cross_18: 7198928679014132437
+      Cross_19: -5453422798912669312
+      Cross_2: 9125700228991883043
+      Cross_20: 8498903631013208127
+      Cross_21: 8698560978125127626
+      Cross_22: -442070212071223897
+      Cross_23: -7863189260364151522
+      Cross_24: -621955370346777361
+      Cross_25: -7118100799825429035
+      Cross_26: 3498972330192290940
+      Cross_27: 8869757294638984655
+      Cross_28: -8857983470421346456
+      Cross_29: 4418057117987704616
+      Cross_3: -547531107328731228
+      Cross_30: 4056481593361157307
+      Cross_31: 5176189348960832049
+      Cross_32: -441846843735770540
+      Cross_33: -3635012260328487377
+      Cross_34: -4177488245128356489
+      Cross_35: 2354611219904245808
+      Cross_36: -5055645346674584964
+      Cross_37: 5138081035576219647
+      Cross_38: 4336400925031345651
+      Cross_39: -1528721097487275042
+      Cross_4: 6298007337890667552
+      Cross_40: 4278716221718221704
+      Cross_41: -4829299151380771773
+      Cross_42: -8622081053262892431
+      Cross_43: -1742930922735433228
+      Cross_44: 9020513893779169977
+      Cross_45: 4846863086548690733
+      Cross_46: -7789883450082046460
+      Cross_47: -7878761483761217567
+      Cross_48: 6947071606888150072
+      Cross_49: -194198114420311073
+      Cross_5: -59113555057678959
+      Cross_50: -4220500698958185323
+      Cross_51: -6844945434231141367
+      Cross_52: -1227429505245309952
+      Cross_53: 6267569595493541079
+      Cross_54: -8821523115743597522
+      Cross_6: 1838728321097833902
+      Cross_7: -4699125682104596830
+      Cross_8: -7177226418052511246
+      Cross_9: -3961628937815981900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

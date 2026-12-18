@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 63445f34173cf284ba720a482bc5a039
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2983768360531156400
+    second: you normal_0
+  - first:
+      213: 2340823265674992513
+    second: you normal_1
+  - first:
+      213: 4274213295790355069
+    second: you normal_2
+  - first:
+      213: 8137660324185175089
+    second: you normal_3
+  - first:
+      213: -3541484736540241580
+    second: you normal_4
+  - first:
+      213: -9161708376383642007
+    second: you normal_5
+  - first:
+      213: -5946898837318474008
+    second: you normal_6
+  - first:
+      213: 8458849976741404881
+    second: you normal_7
+  - first:
+      213: 5786995400581128032
+    second: you normal_8
+  - first:
+      213: 1208444560082958849
+    second: you normal_9
+  - first:
+      213: 2238925595049438363
+    second: you normal_10
+  - first:
+      213: -6667734557409167943
+    second: you normal_11
+  - first:
+      213: 9206007639762949580
+    second: you normal_12
+  - first:
+      213: -2479901981964456711
+    second: you normal_13
+  - first:
+      213: -951771276558790176
+    second: you normal_14
+  - first:
+      213: -6865876314603499775
+    second: you normal_15
+  - first:
+      213: 7196417788118409957
+    second: you normal_16
+  - first:
+      213: -7070241542579563755
+    second: you normal_17
+  - first:
+      213: -2889151690021325634
+    second: you normal_18
+  - first:
+      213: -6653247184434093277
+    second: you normal_19
+  - first:
+      213: 8167485393355128731
+    second: you normal_20
+  - first:
+      213: 1152874391020341183
+    second: you normal_21
+  - first:
+      213: 7794329108994451161
+    second: you normal_22
+  - first:
+      213: 4264719806076359349
+    second: you normal_23
+  - first:
+      213: 2483512022581003983
+    second: you normal_24
+  - first:
+      213: 3374555493442894299
+    second: you normal_25
+  - first:
+      213: -1442394805239252931
+    second: you normal_26
+  - first:
+      213: 5213334369835137263
+    second: you normal_27
+  - first:
+      213: -2662034094194031794
+    second: you normal_28
+  - first:
+      213: 6000943873346652394
+    second: you normal_29
+  - first:
+      213: -1822341932669290051
+    second: you normal_30
+  - first:
+      213: -2658283608109641057
+    second: you normal_31
+  - first:
+      213: 2654844261722559990
+    second: you normal_32
+  - first:
+      213: 4167040150827649665
+    second: you normal_33
+  - first:
+      213: 2157081286637600459
+    second: you normal_34
+  - first:
+      213: 211117094188754300
+    second: you normal_35
+  - first:
+      213: 8120443730419654785
+    second: you normal_36
+  - first:
+      213: 5592965500795799275
+    second: you normal_37
+  - first:
+      213: 7261003534793666398
+    second: you normal_38
+  - first:
+      213: -4783385455530626404
+    second: you normal_39
+  - first:
+      213: -3979156947245951240
+    second: you normal_40
+  - first:
+      213: -2044088384822086673
+    second: you normal_41
+  - first:
+      213: -6123237253866489038
+    second: you normal_42
+  - first:
+      213: -8986868217127041259
+    second: you normal_43
+  - first:
+      213: 6769488280811231556
+    second: you normal_44
+  - first:
+      213: -5515872909197732026
+    second: you normal_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: you normal_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1100
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052ad7a1c768796d0800000000000000
+      internalID: -2983768360531156400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_1
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 414
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b1780ab564c7020800000000000000
+      internalID: 2340823265674992513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_2
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 412
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72f5d5c85e015b30800000000000000
+      internalID: 4274213295790355069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_3
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 412
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134f8dd13f6cee070800000000000000
+      internalID: 8137660324185175089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_4
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 414
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4511d0d456e1adec0800000000000000
+      internalID: -3541484736540241580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_5
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 412
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966aee1c5c21bd080800000000000000
+      internalID: -9161708376383642007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_6
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 411
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6e276f30f587da0800000000000000
+      internalID: -5946898837318474008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_7
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 407
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d02ef7ac3fd36570800000000000000
+      internalID: 8458849976741404881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_8
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 408
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f1570f7a98f4050800000000000000
+      internalID: 5786995400581128032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_9
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 410
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a7f7ebce145c010800000000000000
+      internalID: 1208444560082958849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_10
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 412
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ca37367f2421f10800000000000000
+      internalID: 2238925595049438363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_11
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 402
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5b7094fb27773a0800000000000000
+      internalID: -6667734557409167943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_12
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 413
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc55a9f3c2f42cf70800000000000000
+      internalID: 9206007639762949580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_13
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 411
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fca837594e959dd0800000000000000
+      internalID: -2479901981964456711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_14
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 404
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e11b411111aac2f0800000000000000
+      internalID: -951771276558790176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_15
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 410
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f4a4c6ed187b0a0800000000000000
+      internalID: -6865876314603499775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_16
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 409
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2a91c99dfced360800000000000000
+      internalID: 7196417788118409957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_17
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 406
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513d55ad6c471ed90800000000000000
+      internalID: -7070241542579563755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_18
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 414
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb43f0668dba7e7d0800000000000000
+      internalID: -2889151690021325634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_19
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 402
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32320f8afeaeaa3a0800000000000000
+      internalID: -6653247184434093277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_20
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 415
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fbf1b21bcb85170800000000000000
+      internalID: 8167485393355128731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_21
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 404
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb789638625dfff00800000000000000
+      internalID: 1152874391020341183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_22
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 404
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6e91c47050b2c60800000000000000
+      internalID: 7794329108994451161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_23
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 409
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b211c371145f2b30800000000000000
+      internalID: 4264719806076359349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_24
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 414
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc64a5db605377220800000000000000
+      internalID: 2483512022581003983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_25
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 408
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9b1859754d4de20800000000000000
+      internalID: 3374555493442894299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_26
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 412
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3878d711959bfbe0800000000000000
+      internalID: -1442394805239252931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_27
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 405
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8bb59ecfb795840800000000000000
+      internalID: 5213334369835137263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_28
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 410
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43069b681e8e0bd0800000000000000
+      internalID: -2662034094194031794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_29
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 405
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae842ef88a2a74350800000000000000
+      internalID: 6000943873346652394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_30
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 406
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9b2fbdaadb5b6e0800000000000000
+      internalID: -1822341932669290051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_31
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 413
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9291628421eb1bd0800000000000000
+      internalID: -2658283608109641057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_32
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 412
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f515f14ac6e7d420800000000000000
+      internalID: 2654844261722559990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_33
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 412
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a4fd270fc44d930800000000000000
+      internalID: 4167040150827649665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_34
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 410
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce3da1600e7fed10800000000000000
+      internalID: 2157081286637600459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_35
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 408
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75222de0e90ee200800000000000000
+      internalID: 211117094188754300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_36
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 408
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18026328c8c91b070800000000000000
+      internalID: 8120443730419654785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_37
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 404
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6c2fb7d743e9d40800000000000000
+      internalID: 5592965500795799275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_38
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 404
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f6b349e3444c460800000000000000
+      internalID: 7261003534793666398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_39
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 405
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92b35b85400e9db0800000000000000
+      internalID: -4783385455530626404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_40
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 406
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f690e5c6d137c8c0800000000000000
+      internalID: -3979156947245951240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_41
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 403
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe37d2da170f1a3e0800000000000000
+      internalID: -2044088384822086673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_42
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 406
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b79dfe824e50ba0800000000000000
+      internalID: -6123237253866489038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_43
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 407
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51705e298fa384380800000000000000
+      internalID: -8986868217127041259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_44
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 244
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4495ce0a9bd02fd50800000000000000
+      internalID: 6769488280811231556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: you normal_45
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 118
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647911d30dea373b0800000000000000
+      internalID: -5515872909197732026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      you normal_0: -2983768360531156400
+      you normal_1: 2340823265674992513
+      you normal_10: 2238925595049438363
+      you normal_11: -6667734557409167943
+      you normal_12: 9206007639762949580
+      you normal_13: -2479901981964456711
+      you normal_14: -951771276558790176
+      you normal_15: -6865876314603499775
+      you normal_16: 7196417788118409957
+      you normal_17: -7070241542579563755
+      you normal_18: -2889151690021325634
+      you normal_19: -6653247184434093277
+      you normal_2: 4274213295790355069
+      you normal_20: 8167485393355128731
+      you normal_21: 1152874391020341183
+      you normal_22: 7794329108994451161
+      you normal_23: 4264719806076359349
+      you normal_24: 2483512022581003983
+      you normal_25: 3374555493442894299
+      you normal_26: -1442394805239252931
+      you normal_27: 5213334369835137263
+      you normal_28: -2662034094194031794
+      you normal_29: 6000943873346652394
+      you normal_3: 8137660324185175089
+      you normal_30: -1822341932669290051
+      you normal_31: -2658283608109641057
+      you normal_32: 2654844261722559990
+      you normal_33: 4167040150827649665
+      you normal_34: 2157081286637600459
+      you normal_35: 211117094188754300
+      you normal_36: 8120443730419654785
+      you normal_37: 5592965500795799275
+      you normal_38: 7261003534793666398
+      you normal_39: -4783385455530626404
+      you normal_4: -3541484736540241580
+      you normal_40: -3979156947245951240
+      you normal_41: -2044088384822086673
+      you normal_42: -6123237253866489038
+      you normal_43: -8986868217127041259
+      you normal_44: 6769488280811231556
+      you normal_45: -5515872909197732026
+      you normal_5: -9161708376383642007
+      you normal_6: -5946898837318474008
+      you normal_7: 8458849976741404881
+      you normal_8: 5786995400581128032
+      you normal_9: 1208444560082958849
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

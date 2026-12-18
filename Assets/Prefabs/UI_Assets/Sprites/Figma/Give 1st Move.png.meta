@@ -1,0 +1,2327 @@
+fileFormatVersion: 2
+guid: 9597718fd0c21db44a24ddc55346b641
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -713252551065733893
+    second: Give 1st Move_0
+  - first:
+      213: -6995161723743269721
+    second: Give 1st Move_1
+  - first:
+      213: 5767406043053103337
+    second: Give 1st Move_2
+  - first:
+      213: -6894813023953387733
+    second: Give 1st Move_3
+  - first:
+      213: -7095562589455316750
+    second: Give 1st Move_4
+  - first:
+      213: 6543520301076127752
+    second: Give 1st Move_5
+  - first:
+      213: 7492354500453164373
+    second: Give 1st Move_6
+  - first:
+      213: 65835494466557326
+    second: Give 1st Move_7
+  - first:
+      213: -4135782855792184595
+    second: Give 1st Move_8
+  - first:
+      213: 6048451651717948519
+    second: Give 1st Move_9
+  - first:
+      213: -3316512440776757304
+    second: Give 1st Move_10
+  - first:
+      213: -3022813234416798571
+    second: Give 1st Move_11
+  - first:
+      213: -2011676624212105167
+    second: Give 1st Move_12
+  - first:
+      213: -6701435431367079525
+    second: Give 1st Move_13
+  - first:
+      213: 1964178298061324662
+    second: Give 1st Move_14
+  - first:
+      213: 1747674727680878690
+    second: Give 1st Move_15
+  - first:
+      213: -6295748636205354220
+    second: Give 1st Move_16
+  - first:
+      213: -6995800681269984527
+    second: Give 1st Move_17
+  - first:
+      213: 5147118691734430737
+    second: Give 1st Move_18
+  - first:
+      213: -4886254848228452445
+    second: Give 1st Move_19
+  - first:
+      213: 6000391315322168117
+    second: Give 1st Move_20
+  - first:
+      213: 7918879155044956009
+    second: Give 1st Move_21
+  - first:
+      213: 2662102253732626526
+    second: Give 1st Move_22
+  - first:
+      213: 6072776589077456485
+    second: Give 1st Move_23
+  - first:
+      213: -4872300902073276049
+    second: Give 1st Move_24
+  - first:
+      213: 6024119952464733324
+    second: Give 1st Move_25
+  - first:
+      213: -9014584691360050388
+    second: Give 1st Move_26
+  - first:
+      213: -6235596036529376266
+    second: Give 1st Move_27
+  - first:
+      213: -7475197020447182747
+    second: Give 1st Move_28
+  - first:
+      213: 5159687488063926504
+    second: Give 1st Move_29
+  - first:
+      213: -1539074071444164388
+    second: Give 1st Move_30
+  - first:
+      213: 3816910573784280907
+    second: Give 1st Move_31
+  - first:
+      213: -3870718578238649358
+    second: Give 1st Move_32
+  - first:
+      213: 1453039559422283983
+    second: Give 1st Move_33
+  - first:
+      213: 1890362436933476922
+    second: Give 1st Move_34
+  - first:
+      213: -4449350097808410786
+    second: Give 1st Move_35
+  - first:
+      213: -7608977938000230487
+    second: Give 1st Move_36
+  - first:
+      213: -6933249492090818204
+    second: Give 1st Move_37
+  - first:
+      213: -3324921731674103631
+    second: Give 1st Move_38
+  - first:
+      213: 3167265568927854545
+    second: Give 1st Move_39
+  - first:
+      213: -1975385683596632048
+    second: Give 1st Move_40
+  - first:
+      213: -9190372158346852947
+    second: Give 1st Move_41
+  - first:
+      213: -5493206770400217714
+    second: Give 1st Move_42
+  - first:
+      213: -251963687221912828
+    second: Give 1st Move_43
+  - first:
+      213: 5760091530135025021
+    second: Give 1st Move_44
+  - first:
+      213: -1387373528536177616
+    second: Give 1st Move_45
+  - first:
+      213: -2608464266492283234
+    second: Give 1st Move_46
+  - first:
+      213: 3873672238525344752
+    second: Give 1st Move_47
+  - first:
+      213: -6744435512719017422
+    second: Give 1st Move_48
+  - first:
+      213: 4642646007912678603
+    second: Give 1st Move_49
+  - first:
+      213: 6761145132520385018
+    second: Give 1st Move_50
+  - first:
+      213: 6589593227403601945
+    second: Give 1st Move_51
+  - first:
+      213: 150979581880530792
+    second: Give 1st Move_52
+  - first:
+      213: 3129352746862997426
+    second: Give 1st Move_53
+  - first:
+      213: -4587497369876713200
+    second: Give 1st Move_54
+  - first:
+      213: 8937666432271886424
+    second: Give 1st Move_55
+  - first:
+      213: -4862257355200874196
+    second: Give 1st Move_56
+  - first:
+      213: -1877471625962865030
+    second: Give 1st Move_57
+  - first:
+      213: 8783228578119168114
+    second: Give 1st Move_58
+  - first:
+      213: 8656794516663722919
+    second: Give 1st Move_59
+  - first:
+      213: 7617995342073742087
+    second: Give 1st Move_60
+  - first:
+      213: -1306236605501427034
+    second: Give 1st Move_61
+  - first:
+      213: -7888037233289920761
+    second: Give 1st Move_62
+  - first:
+      213: 456384504163733104
+    second: Give 1st Move_63
+  - first:
+      213: -1013123607331573294
+    second: Give 1st Move_64
+  - first:
+      213: 1606792336680719851
+    second: Give 1st Move_65
+  - first:
+      213: -3749342393649701597
+    second: Give 1st Move_66
+  - first:
+      213: 1227153214491219351
+    second: Give 1st Move_67
+  - first:
+      213: 6328097794127769334
+    second: Give 1st Move_68
+  - first:
+      213: -6816981206545030614
+    second: Give 1st Move_69
+  - first:
+      213: 1585956190291154997
+    second: Give 1st Move_70
+  - first:
+      213: -6574882102746332566
+    second: Give 1st Move_71
+  - first:
+      213: 4308655179336943013
+    second: Give 1st Move_72
+  - first:
+      213: -4780488857804409905
+    second: Give 1st Move_73
+  - first:
+      213: 8259292182258267331
+    second: Give 1st Move_74
+  - first:
+      213: -7845562703486883072
+    second: Give 1st Move_75
+  - first:
+      213: 2432235132403663316
+    second: Give 1st Move_76
+  - first:
+      213: 8473845287104338552
+    second: Give 1st Move_77
+  - first:
+      213: 7032829959250608851
+    second: Give 1st Move_78
+  - first:
+      213: 732098647127147466
+    second: Give 1st Move_79
+  - first:
+      213: 7895293855569075536
+    second: Give 1st Move_80
+  - first:
+      213: 2798440856864189545
+    second: Give 1st Move_81
+  - first:
+      213: -5252536046818264335
+    second: Give 1st Move_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Give 1st Move_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1343
+        height: 746
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4f59275940a16f0800000000000000
+      internalID: -713252551065733893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_1
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 665
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac8fd569713cee90800000000000000
+      internalID: -6995161723743269721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_2
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 645
+        width: 23
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e81f973d31f90050800000000000000
+      internalID: 5767406043053103337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_3
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 625
+        width: 240
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f7582c514b050a0800000000000000
+      internalID: -6894813023953387733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_4
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 628
+        width: 44
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f807f53b6f778d90800000000000000
+      internalID: -7095562589455316750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_5
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 589
+        width: 100
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80023367b014fca50800000000000000
+      internalID: 6543520301076127752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_6
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 644
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5556fc2d8b03af760800000000000000
+      internalID: 7492354500453164373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_7
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 639
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e859a4d8805e9e000800000000000000
+      internalID: 65835494466557326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_8
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 643
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de23b5ca76fba96c0800000000000000
+      internalID: -4135782855792184595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_9
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 620
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764e5cd2bba60f350800000000000000
+      internalID: 6048451651717948519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_10
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 627
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf665ab18169f1d0800000000000000
+      internalID: -3316512440776757304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_11
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 624
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594bc3cf06fcc06d0800000000000000
+      internalID: -3022813234416798571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_12
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 576
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13861e2c4c61514e0800000000000000
+      internalID: -2011676624212105167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_13
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 578
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99062c1bf7bff2a0800000000000000
+      internalID: -6701435431367079525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_14
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 562
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6710a7361c9224b10800000000000000
+      internalID: 1964178298061324662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_15
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 541
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268a85eb7ecf04810800000000000000
+      internalID: 1747674727680878690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_16
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 465
+        width: 75
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41374dfb8f101a8a0800000000000000
+      internalID: -6295748636205354220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_17
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 544
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f28771885ce9ee90800000000000000
+      internalID: -6995800681269984527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_18
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 545
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114aa95fd2d3e6740800000000000000
+      internalID: 5147118691734430737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_19
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 542
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a71051aa19803cb0800000000000000
+      internalID: -4886254848228452445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 538
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533ed1f1c1ca54350800000000000000
+      internalID: 6000391315322168117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 486
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96733bfa2a285ed60800000000000000
+      internalID: 7918879155044956009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_22
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 448
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50008535efa1f420800000000000000
+      internalID: 2662102253732626526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_23
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 454
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56625400226d64450800000000000000
+      internalID: 6072776589077456485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_24
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 454
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f696b15e42c126cb0800000000000000
+      internalID: -4872300902073276049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_25
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 457
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84e00bfd29f99350800000000000000
+      internalID: 6024119952464733324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_26
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 448
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c235fc90cf2c5e280800000000000000
+      internalID: -9014584691360050388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_27
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 450
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f335df3176b679a0800000000000000
+      internalID: -6235596036529376266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_28
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 439
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560ff2a4ae3c24890800000000000000
+      internalID: -7475197020447182747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 441
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0f316ee64ea9740800000000000000
+      internalID: 5159687488063926504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_30
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 440
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd07e80594c14aae0800000000000000
+      internalID: -1539074071444164388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_31
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 426
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f28d9a1f368f430800000000000000
+      internalID: 3816910573784280907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_32
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 435
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb849606f1784ac0800000000000000
+      internalID: -3870718578238649358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_33
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 434
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc094ffd7cb3a2410800000000000000
+      internalID: 1453039559422283983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_34
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 432
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32692eee9aeb3a10800000000000000
+      internalID: 1890362436933476922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_35
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 424
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57b7c2e8abb042c0800000000000000
+      internalID: -4449350097808410786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_36
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 427
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a746b521ea776690800000000000000
+      internalID: -7608977938000230487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_37
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 420
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461f4c4225628cf90800000000000000
+      internalID: -6933249492090818204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_38
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 415
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0a69d1d418bd1d0800000000000000
+      internalID: -3324921731674103631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_39
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 414
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df2549014364fb20800000000000000
+      internalID: 3167265568927854545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_40
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 420
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010a4d2df250694e0800000000000000
+      internalID: -1975385683596632048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_41
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 419
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da58814f63d357080800000000000000
+      internalID: -9190372158346852947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_42
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 406
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85368ceb8534c3b0800000000000000
+      internalID: -5493206770400217714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 410
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b17d68c58d08cf0800000000000000
+      internalID: -251963687221912828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_44
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 408
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d753f677ab4ffef40800000000000000
+      internalID: 5760091530135025021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_45
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 408
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03422dc502f0fbce0800000000000000
+      internalID: -1387373528536177616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_46
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 391
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e967d62e19fdccbd0800000000000000
+      internalID: -2608464266492283234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_47
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 386
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb6899906c02c530800000000000000
+      internalID: 3873672238525344752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_48
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 392
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a7add72a3f662a0800000000000000
+      internalID: -6744435512719017422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_49
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 379
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4458742fdfd6040800000000000000
+      internalID: 4642646007912678603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_50
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 384
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af92dba0da964dd50800000000000000
+      internalID: 6761145132520385018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_51
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 383
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91826bd8020f27b50800000000000000
+      internalID: 6589593227403601945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_52
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 374
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867735a3123681200800000000000000
+      internalID: 150979581880530792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_53
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 327
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf69a54eb1bd6b20800000000000000
+      internalID: 3129352746862997426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_54
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 322
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011b57c927fe550c0800000000000000
+      internalID: -4587497369876713200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_55
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 307
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858af703448f80c70800000000000000
+      internalID: 8937666432271886424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_56
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 293
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29b8b062bac58cb0800000000000000
+      internalID: -4862257355200874196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_57
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 278
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ebb92e081e1f5e0800000000000000
+      internalID: -1877471625962865030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_58
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2703ad33bdb44e970800000000000000
+      internalID: 8783228578119168114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_59
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 284
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a36a4b4fbc132870800000000000000
+      internalID: 8656794516663722919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_60
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 286
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703c2e8d66e88b960800000000000000
+      internalID: 7617995342073742087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_61
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 294
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2b9706ab05fdde0800000000000000
+      internalID: -1306236605501427034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_62
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 293
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ff2becdef088290800000000000000
+      internalID: -7888037233289920761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_63
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 286
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e0cabd947655600800000000000000
+      internalID: 456384504163733104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_64
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 276
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d170776279a0f1f0800000000000000
+      internalID: -1013123607331573294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_65
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 277
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be59ca7fd197c4610800000000000000
+      internalID: 1606792336680719851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_66
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 259
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d523535f8a7fbc0800000000000000
+      internalID: -3749342393649701597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_67
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 210
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7955abac859b70110800000000000000
+      internalID: 1227153214491219351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_68
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 196
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe2be28a6be1d750800000000000000
+      internalID: 6328097794127769334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_69
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 199
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22ae57e5b73561a0800000000000000
+      internalID: -6816981206545030614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_70
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 104
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538d2a790c2720610800000000000000
+      internalID: 1585956190291154997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_71
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 108
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a624bb1109351c4a0800000000000000
+      internalID: -6574882102746332566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_72
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 112
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a58600be0b6bcb30800000000000000
+      internalID: 4308655179336943013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_73
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 111
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3fad146ba48adb0800000000000000
+      internalID: -4780488857804409905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_74
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c43aabea76ee9270800000000000000
+      internalID: 8259292182258267331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_75
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b6c9be946fe1390800000000000000
+      internalID: -7845562703486883072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_76
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 95
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1452567f801c120800000000000000
+      internalID: 2432235132403663316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_77
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 100
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ad87b6465299570800000000000000
+      internalID: 8473845287104338552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_78
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 99
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d28bde1691a99160800000000000000
+      internalID: 7032829959250608851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_79
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 96
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3ce8a37dfe82a00800000000000000
+      internalID: 732098647127147466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_80
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05dd48a3ee7b19d60800000000000000
+      internalID: 7895293855569075536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_81
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 90
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c645ee12f06d620800000000000000
+      internalID: 2798440856864189545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Give 1st Move_82
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 86
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa76776b4e3b17b0800000000000000
+      internalID: -5252536046818264335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Give 1st Move_0: -713252551065733893
+      Give 1st Move_1: -6995161723743269721
+      Give 1st Move_10: -3316512440776757304
+      Give 1st Move_11: -3022813234416798571
+      Give 1st Move_12: -2011676624212105167
+      Give 1st Move_13: -6701435431367079525
+      Give 1st Move_14: 1964178298061324662
+      Give 1st Move_15: 1747674727680878690
+      Give 1st Move_16: -6295748636205354220
+      Give 1st Move_17: -6995800681269984527
+      Give 1st Move_18: 5147118691734430737
+      Give 1st Move_19: -4886254848228452445
+      Give 1st Move_2: 5767406043053103337
+      Give 1st Move_20: 6000391315322168117
+      Give 1st Move_21: 7918879155044956009
+      Give 1st Move_22: 2662102253732626526
+      Give 1st Move_23: 6072776589077456485
+      Give 1st Move_24: -4872300902073276049
+      Give 1st Move_25: 6024119952464733324
+      Give 1st Move_26: -9014584691360050388
+      Give 1st Move_27: -6235596036529376266
+      Give 1st Move_28: -7475197020447182747
+      Give 1st Move_29: 5159687488063926504
+      Give 1st Move_3: -6894813023953387733
+      Give 1st Move_30: -1539074071444164388
+      Give 1st Move_31: 3816910573784280907
+      Give 1st Move_32: -3870718578238649358
+      Give 1st Move_33: 1453039559422283983
+      Give 1st Move_34: 1890362436933476922
+      Give 1st Move_35: -4449350097808410786
+      Give 1st Move_36: -7608977938000230487
+      Give 1st Move_37: -6933249492090818204
+      Give 1st Move_38: -3324921731674103631
+      Give 1st Move_39: 3167265568927854545
+      Give 1st Move_4: -7095562589455316750
+      Give 1st Move_40: -1975385683596632048
+      Give 1st Move_41: -9190372158346852947
+      Give 1st Move_42: -5493206770400217714
+      Give 1st Move_43: -251963687221912828
+      Give 1st Move_44: 5760091530135025021
+      Give 1st Move_45: -1387373528536177616
+      Give 1st Move_46: -2608464266492283234
+      Give 1st Move_47: 3873672238525344752
+      Give 1st Move_48: -6744435512719017422
+      Give 1st Move_49: 4642646007912678603
+      Give 1st Move_5: 6543520301076127752
+      Give 1st Move_50: 6761145132520385018
+      Give 1st Move_51: 6589593227403601945
+      Give 1st Move_52: 150979581880530792
+      Give 1st Move_53: 3129352746862997426
+      Give 1st Move_54: -4587497369876713200
+      Give 1st Move_55: 8937666432271886424
+      Give 1st Move_56: -4862257355200874196
+      Give 1st Move_57: -1877471625962865030
+      Give 1st Move_58: 8783228578119168114
+      Give 1st Move_59: 8656794516663722919
+      Give 1st Move_6: 7492354500453164373
+      Give 1st Move_60: 7617995342073742087
+      Give 1st Move_61: -1306236605501427034
+      Give 1st Move_62: -7888037233289920761
+      Give 1st Move_63: 456384504163733104
+      Give 1st Move_64: -1013123607331573294
+      Give 1st Move_65: 1606792336680719851
+      Give 1st Move_66: -3749342393649701597
+      Give 1st Move_67: 1227153214491219351
+      Give 1st Move_68: 6328097794127769334
+      Give 1st Move_69: -6816981206545030614
+      Give 1st Move_7: 65835494466557326
+      Give 1st Move_70: 1585956190291154997
+      Give 1st Move_71: -6574882102746332566
+      Give 1st Move_72: 4308655179336943013
+      Give 1st Move_73: -4780488857804409905
+      Give 1st Move_74: 8259292182258267331
+      Give 1st Move_75: -7845562703486883072
+      Give 1st Move_76: 2432235132403663316
+      Give 1st Move_77: 8473845287104338552
+      Give 1st Move_78: 7032829959250608851
+      Give 1st Move_79: 732098647127147466
+      Give 1st Move_8: -4135782855792184595
+      Give 1st Move_80: 7895293855569075536
+      Give 1st Move_81: 2798440856864189545
+      Give 1st Move_82: -5252536046818264335
+      Give 1st Move_9: 6048451651717948519
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
