@@ -492,5 +492,4 @@ public class OfflineGameManager : MonoBehaviour
         }
     }
     // Learning Git - first practical change
-    // Testing changes on a separate Git branch
 }
