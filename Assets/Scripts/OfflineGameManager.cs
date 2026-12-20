@@ -491,4 +491,5 @@ public class OfflineGameManager : MonoBehaviour
             Invoke(nameof(PerformAIMove), 0.6f);
         }
     }
+    // Practice: Improve game UI
 }
